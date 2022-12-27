@@ -1,3 +1,4 @@
+# Speedrunning Turok: Remastered
 ## Overview
 ## Categories
 - Any% PC Remaster
@@ -7,15 +8,16 @@
 - Any% N64
 ## Setup
 [[ Setup Guide | setup ]]  
-[Setup Guide](../setup/README.md)
 ## Glossary
-[*Each trick might deserve its own page linked from the glossary*]
+[^1]
 - Reset wall  
 - Gate skips  
 - Catacannon https://www.youtube.com/watch?v=SkRxgITGAqs  
 - Puril smashes  
 - Bullet casing key (Last key of jungle)  
 - Canyon skip  
+
+[^1]: *Each trick might deserve its own page linked from the glossary*
 ## Routes
 ### Current
 - 1.x Catacannon
