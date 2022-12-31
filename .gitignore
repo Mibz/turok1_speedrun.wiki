@@ -1,0 +1,4 @@
+# Ignore all my temporary crap
+**/backups/**
+**/tmp/**
+**/versions/**
