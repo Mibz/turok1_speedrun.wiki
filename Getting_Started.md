@@ -23,7 +23,7 @@ Available values for each setting are listed in square brackets with the recomme
 
 ### Input
 - **Bindings**
-    - These can generally be set to your personal preference for an FPS with lots of movement and jumping; however, certain tricks (like [Reset Wall Skip](home)) exist that benefit from having extra bindings on top of your regular ones. Those bindings should be described on the trick's page
+    - These can generally be set to your personal preference for an FPS with lots of movement and jumping; however, certain tricks (like [Reset Wall Skip](tricks/Reset_Wall_Skip.md)) exist that benefit from having extra bindings on top of your regular ones. Those bindings should be described on the trick's page
     - In addition to regular movement, many routes utilize *weapon swapping*, the *automap*, *saving*, and *loading*. So make sure you're able to perform all these functions comfortably and quickly
 
 - **Mouse**
