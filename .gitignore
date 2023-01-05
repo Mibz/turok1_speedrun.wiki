@@ -1,4 +1,6 @@
 # Ignore all my temporary crap
 **/backups/**
 **/tmp/**
-**/versions/**
+
+# Ignore splits until they're clean
+**/splits/**
