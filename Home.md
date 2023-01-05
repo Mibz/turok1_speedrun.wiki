@@ -8,9 +8,9 @@ Don't hesitate to join us on <a href="https://discord.gg/C8vczW2">Discord</a> to
 ## Categories
 ### PC (Turok: Remastered)
 #### Full Game
-- [Any%](/categories/Any%)
-- [100%](/categories/100%25.md)
-- [Any% Hardcore](categories/Any%_Hardcore.md)
+- [Any%](categories/Any%25.md)
+- [100%](categories/100%25.md)
+- [Any% Hardcore](categories/Any%25_Hardcore.md)
 - [Knife Only](categories/Knife_Only.md)
 #### Individual Levels
 - [Time Trial](categories/Time_Trial.md)
@@ -21,7 +21,7 @@ Don't hesitate to join us on <a href="https://discord.gg/C8vczW2">Discord</a> to
 ## Tricks
 - [Bullet Casing Collision](tricks/Bullet_Casing_Collision.md)
 - [Canyon Skip](tricks/Canyon_Skip.md)
-- [Catacannon](tricks/Catacannon)  
+- [Catacannon](tricks/Catacannon.md)  
 - [Gate Skips](tricks/Gate_Skip.md)
 - [Godjump](tricks/Godjump.md)
 - [Load Warping](tricks/Load_Warping.md)
