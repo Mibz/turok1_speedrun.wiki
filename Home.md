@@ -8,28 +8,28 @@ Don't hesitate to join us on <a href="https://discord.gg/C8vczW2">Discord</a> to
 ## Categories
 ### PC (Turok: Remastered)
 #### Full Game
-- [Any%](categories/Any%)
-- [100%](categories/100%)
-- [Any% Hardcore](categories/Any%_Hardcore)
-- [Knife Only](categories/Knife_Only)
+- [Any%](/categories/Any%)
+- [100%](/categories/100%25.md)
+- [Any% Hardcore](categories/Any%_Hardcore.md)
+- [Knife Only](categories/Knife_Only.md)
 #### Individual Levels
-- [Time Trial](categories/Time_Trial)
-- [Individual Levels](levels/Levels)
+- [Time Trial](categories/Time_Trial.md)
+- [Individual Levels](levels/Levels.md)
 ### N64 (Turok: Dinosaur Hunter)
 - Any% N64
 
 ## Tricks
-- [Bullet Casing Collision](tricks/Bullet_Casing_Collision)
-- [Canyon Skip](tricks/Canyon_Skip)
+- [Bullet Casing Collision](tricks/Bullet_Casing_Collision.md)
+- [Canyon Skip](tricks/Canyon_Skip.md)
 - [Catacannon](tricks/Catacannon)  
-- [Gate Skips](tricks/Gate_Skip)
-- [Godjump](tricks/Godjump)
-- [Load Warping](tricks/Load_Warping)
-- [Puril Smash](tricks/Puril_Smash)
-- [Quick Save/Load](tricks/Quick_SaveLoad)
-- [Reset Wall Skip](tricks/Reset_Wall_Skip)
-- [Speedjump](tricks/Speedjump)
-- [Weapon Swap Queuing](tricks/Weapon_Swap_Queue)
+- [Gate Skips](tricks/Gate_Skip.md)
+- [Godjump](tricks/Godjump.md)
+- [Load Warping](tricks/Load_Warping.md)
+- [Puril Smash](tricks/Puril_Smash.md)
+- [Quick Save/Load](tricks/Quick_SaveLoad.md)
+- [Reset Wall Skip](tricks/Reset_Wall_Skip.md)
+- [Speedjump](tricks/Speedjump.md)
+- [Weapon Swap Queuing](tricks/Weapon_Swap_Queue.md)
 
 ## Resources
 - <a href="https://www.speedrun.com/turok1" target="_blank">speedrun.com</a>  
