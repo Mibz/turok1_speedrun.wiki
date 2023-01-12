@@ -12,4 +12,3 @@
 
 ### Video
 [Link to a video of a guide would be great, but simply a video of it being used is fine too]
-[Ancient City Gate Skip](https://www.youtube.com/watch?v=hhJvdLjPx3Q)
