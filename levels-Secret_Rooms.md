@@ -1,5 +1,5 @@
 ## Overview
-You will find blue portals throughout the game that send you to a secret room, usually allowing you to perform a platforming puzzle in exchange for resources like weapons, ammo, health, and armour. Each level has two secret rooms, but potentially multiple portals [^blue] to a single secret room. Once you've completed both secret rooms in a level, there is no need to check any further secret portals.
+You will find blue portals throughout the game that send you to a secret room, usually allowing you to perform a platforming puzzle in exchange for resources like weapons, ammo, health, and armour. Each level has two secret rooms, but potentially multiple portals to a single secret room. Once you've completed both secret rooms in a level, there is no need to check any further secret portals.
 
 These rooms are entirely optional. The game can be 100% completed without ever entering them.
 
