@@ -1,9 +1,15 @@
 ## Overview
-[What's the goal of this category?]
+The goal of Any% Hardcore is to complete the game as quickly as possible on Hardcore difficulty
 
 ## Rules
-[What are the current rules for the category?]
+- Time starts on new game and ends on final hit of the Campaigner
+- The entire game must be played on Hardcore difficulty
+- Any usage of mods, cheats or console commands automatically disqualifies the run
+- Load warping is allowed, but any saves used in a run must be created after the timer starts running
+- FPS must be displayed at all times for runs using version 1.4.6 or lower and can never exceed 62.4
 
 ## Routes
-[What are the current routes for the category? Is one recommended for beginners or is it personal preference?]
-[Make sure you link to any tricks used! If the trick doesn't exist, make a page!]
+### Current
+
+### Deprecated
+
