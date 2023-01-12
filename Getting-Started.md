@@ -14,13 +14,13 @@ Purchase and install the game using <a href="https://store.steampowered.com/app/
 The game offers English, English, Français, Deutsch, l'Italiano, and Español text language support.
 
 ## In-Game Options
-Launch the game and select **Options** or ~~open **config.cfg** in the game's root directory~~. Note that the options discussed in the Mandatory section are only the ones that have a known impact on current routes. The remainder of options are discussed in the [Optional](Setup#Optional) section, but are generally personal preference
+Launch the game and select **Options** or ~~open **config.cfg** in the game's root directory~~. Note that the options discussed in the Mandatory section are only the ones that have a known impact on current routes. The remainder of options are discussed in the [Optional](Getting-Started#optional) section, but are generally personal preference
 
 Available values for each setting are listed in square brackets with the recommended setting [***bolded and italicized***]
 
 ### Input
 - **Bindings**
-    - These can generally be set to your personal preference for an FPS with lots of movement and jumping; however, certain tricks (like [Reset Wall Skip](tricks/Reset_Wall_Skip.md)) exist that benefit from having extra bindings on top of your regular ones. Those bindings should be described on the trick's page
+    - These can generally be set to your personal preference for an FPS with lots of movement and jumping; however, certain tricks (like [Chainjump](tech_Chainjump)) exist that benefit from having extra bindings on top of your regular ones. Those bindings should be described on the trick's page
     - In addition to regular movement, many routes utilize *weapon swapping*, the *automap*, *saving*, and *loading*. So make sure you're able to perform all these functions comfortably and quickly
 
 - **Mouse**
