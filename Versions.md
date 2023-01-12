@@ -11,6 +11,3 @@
 
 [1]: A bug in 2.0.0 causes the game to sometimes run at 59 FPS, this is fixed in 2.0.0 U1  
 [2]: <a href="https://steamcommunity.com/app/405820/discussions/0/458604254452703611/?ctp=7#c1642043096898544736" target="_blank">Developer comment</a>
-
-## TO-DO
-- [ ] Is there a way to make this table less hideous?
