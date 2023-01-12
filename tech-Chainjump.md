@@ -1,5 +1,6 @@
 ## Overview
 [Provide a brief summary of the trick, where it's used, how difficult it is, how much time can be saved, etc.]
+It's kinda hard to describe but afaik it's the game pushing you out of a wall, setting your state to grounded and allowing you to repeatedly jump up certain walls
 
 ## [Variation 1]
 [Rename this header to the trick or variation name. If the trick has multiple variations that don't deserve their own page then this header and everything under it should be used as a template for each variation]

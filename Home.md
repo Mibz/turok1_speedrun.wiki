@@ -20,7 +20,8 @@ Don't hesitate to join us on <a href="https://discord.gg/C8vczW2">Discord</a> to
 
 ## Techniques
 - [Canyon Skip](tech-Canyon_Skip)
-- [Catacannon](tech-Catacannon)  
+- [Catacannon](tech-Catacannon)
+- [Chainjump](tech-Chainjump)
 - [Gate Skips](tech-Gate_Skip)
 - [Godjump](tech-Godjump)
 - [Load Warping](tech-Load_Warping)
