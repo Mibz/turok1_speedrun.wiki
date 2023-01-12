@@ -1,4 +1,4 @@
-If you just want to get up and running as quickly as possible to see if the game is for then you only need to follow what's listed under the **Mandatory** heading. Once you start completing runs you'll want to figure out which [route](Home:Routes) you want to compete in, which **Patch** is optimal for that route, and install the **Optional** apps to begin tracking and optimizing your runs
+If you just want to get up and running as quickly as possible to see if the game is for then you only need to follow what's listed under the **Mandatory** heading. Once you start completing runs you'll want to figure out which [category](Home#categories) you want to compete in, which **Patch** is optimal for that category, and install the **Optional** apps to begin tracking and optimizing your runs.
 
 # Mandatory
 ## System Requirements
