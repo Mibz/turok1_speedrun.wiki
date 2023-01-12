@@ -77,5 +77,5 @@ To load a specific map, use the console command `map levels/[MAPID].map` where [
 | level50 | Cinematic | ? | Enemy gallery |  
 | level51 | Cinematic | N/A | Sculptured Software logo |  
 
-[^details]
-[^details]: TODO: Fill in some more new-player-friendly details on these maps
+## TO-DO
+- [ ] Fill in some more new-player-friendly details on these maps

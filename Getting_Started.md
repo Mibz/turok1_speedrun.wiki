@@ -10,14 +10,11 @@ If you just want to get up and running as quickly as possible to see if the game
 Steam Deck is supported but no tests have yet been performed to know how well it runs
 
 ## Installation
-Purchase and install the game using <a href="https://store.steampowered.com/app/405820/" target="_blank">Steam</a> [^gog]. There are no known regional differences
+Purchase and install the game using <a href="https://store.steampowered.com/app/405820/" target="_blank">Steam</a>. There are no known regional differences
 The game offers English, English, Français, Deutsch, l'Italiano, and Español text language support.
-[^gog]: Can you run older versions on GOG? Do we need to get GOG instructions on here?
 
 ## In-Game Options
-Launch the game and select **Options** or ~~open **config.cfg** in the game's root directory~~[^config]. Note that the options discussed in the Mandatory section are only the ones that have a known impact on current routes[^preconfig]. The remainder of options are discussed in the [Optional](Setup#Optional) section, but are generally personal preference
-[^config]: TODO: Add config.cfg variable for each setting
-[^preconfig]: TODO: Add a code snippet that you can add to your `config.cfg` to get "optimal" settings
+Launch the game and select **Options** or ~~open **config.cfg** in the game's root directory~~. Note that the options discussed in the Mandatory section are only the ones that have a known impact on current routes. The remainder of options are discussed in the [Optional](Setup#Optional) section, but are generally personal preference
 
 Available values for each setting are listed in square brackets with the recommended setting [***bolded and italicized***]
 
@@ -31,35 +28,29 @@ Available values for each setting are listed in square brackets with the recomme
     - A *Smooth Threshold* of [1] disables acceleration/smoothing. 
 
 - **Joystick/Controller**
-    - Set *Move Sensitivity* to [***5.0***] as it determines your maximum movement speed. [^mov_sens]
+    - Set *Move Sensitivity* to [***5.0***] as it determines your maximum movement speed.
     - Adjust X/Y sensitivity, acceleration, and inversion to your preference
-    - *Turn Accel Threshold* is acceleration that only applies to looking, not movement. A value of 0 removes acceleration, a value of 10000 appears to add ~1 second delay before maximum turning speed is achieved.[^turn_accel]
+    - *Turn Accel Threshold* is acceleration that only applies to looking, not movement. A value of 0 removes acceleration, a value of 10000 appears to add ~1 second delay before maximum turning speed is achieved.
     - If you have issues with a rogue input device interfering with your gameplay, you can disable joystick/controller inputs altogether by changing the following settings to [-1] in console or config.cfg:
         - in_joystick_lookaxis
         - in_joystick_strafeaxis
         - in_joystick_yaxis
         - in_joystick_xaxis
-[^mov_sens]: TODO: Can we confirm that a controller at 5.0 moves at the same speed as a keyboard?
-[^turn_accel]: TODO: I hand timed this with a phone, would be nice to do a proper test
 
 ### Gameplay
 - Game Difficulty [***Easy***, Normal, Hard, Hardcore]
-    - Unless your category explicitly requires a certain difficulty, there are no rules about which difficulty you play on or how often you change it. Because of this, most speedrunners play on [Easy] for the entirety of the run.[^difficulty]
-[^difficulty]: There is a discussion about whether increasing difficulty prior to intended deaths could result in a time save, but the ability to intentionally take damage in the lead-up to a known death as well as the high risk and cost of precise menu actions to change the difficulty up and then down again means that it's rarely investigated
+    - Unless your category explicitly requires a certain difficulty, there are no rules about which difficulty you play on or how often you change it. Because of this, most speedrunners play on [Easy] for the entirety of the run.<sup>[1]</sup>
 
 - Projectile Collision [***Default***/Precise]
-    - This setting controls whether projectiles collide with the original hitboxes and invisible walls [Default] or models [Precise].[^proj_col]
+    - This setting controls whether projectiles collide with the original hitboxes and invisible walls [Default] or models [Precise].
     - [Default] is generally preferred as the original hitboxes are much larger than the models, so it makes hitting enemies that much easier
-[^proj_col]: TODO: Does this impact enemy projectiles as well? I assume yes
 
 - Extend Draw Distance [***On***/Off]
     - This setting doesn't just increase your view distance, but the distance at which AI can see and react to you as well
-    - The benefits of extended visibility to the player far outweigh the drawbacks of aggro distance on current routes and so this is generally set to [On] [^draw]
-[^draw]: Jeck: "AFAIK the only NPC that would benefit from a shorter aggro range would be marvin at godjump but I tested it there and he activates at the same distance regardless of the draw distance setting toggle"
+    - The benefits of extended visibility to the player far outweigh the drawbacks of aggro distance on current routes and so this is generally set to [On]<sup>[2]</sup>
 
 - Show Death Cinematics [***On***/Off]
-    - Counter-intuitively, death cinematics are preferrable for routes that require deaths as they can be skipped, but the "non-cinematic" death animation cannot be. This is ~1 second of time save per death[^death]
-[^death]: TODO: I hand-timed this on 1.4.6, a proper test would be nice
+    - Counter-intuitively, death cinematics are preferrable for routes that require deaths as they can be skipped, but the "non-cinematic" death animation cannot be. This is ~1 second of time save per death
 
 - HUD Options
     - Show Crosshair [***On***/Off]
@@ -90,9 +81,8 @@ Make sure `sobek.exe` is selected for the next portion or you will be limiting y
 - Framerate limit: 62.4
 Note that you cannot use [Num .] here
 - Show own statistics: ON
-- Set size and position to whatever you like. The smallest setting is acceptable as long as it's clearly visible in the recording of a run.[^fps_pos]
+- Set size and position to whatever you like. The smallest setting is acceptable as long as it's clearly visible in the recording of a run.
 - Afterburner does not need to be running at all times, only when the game is running, so you do not need to have it run on boot
-[^fps_pos]: TODO: I'm talkin out my buuuutt, is this the only requirement for the FPS counter?
 
 **The 62.4 FPS Limit**
 - Why 62.4 and not just 60 or 62?
@@ -100,8 +90,7 @@ The entire game runs faster at higher framerates. While the game tries to keep i
 People running the game on 60 Hz monitors without v-sync are able to maintain 62.4 FPS, with spikes to 62.6 FPS
 It was noticed that monitors with higher refresh rates were able to get up to 62.9 FPS
 This doesn't sound like much, but it adds up to about a dozen seconds over the course of a run
-Capping the FPS at 62.4 removes the advantage of higher refresh rate monitors while preserving the integrity of the old records[^62.4]
-[^62.4]: TODO: Continuing to talk from muh butt. Somebody with authority needs to speak to the history of this
+Capping the FPS at 62.4 removes the advantage of higher refresh rate monitors while preserving the integrity of the old records [citation needed]
 
 ## LiveSplit
 ### Install
@@ -141,15 +130,14 @@ Get the latest stable version https://livesplit.org/downloads/
     - Head Bobbing [On/Off]
         - Causes the crosshair to bob up and down while moving
     - Turn Bobbing [On/Off]
-        - This appears to add an up/down bobbing effect while turning (not strafing) side to side[^turn_bobbing]
+        - This appears to add an up/down bobbing effect while turning (not strafing) side to side [Verification Needed]
     - Adjust View to Slopes [On/Off]
         - If his setting are enabled then the game will slowly aim up or down to compensate for a slope
         - Note that Head Bobbing must also be enabled for this setting to work
     - Underwater Bobbing [On/Off]
         - Despite the name, enabling this setting just adds a FOV-changing effect while underwater. 
-[^turn_bobbing]: TODO: Is this correct? Can somebody confirm?
 
-### Graphics [^examples]  
+### Graphics
 - FXAA Antialiasing [On/Off]
     - TODO:
 - Bloom [On/Off]
@@ -168,23 +156,19 @@ Get the latest stable version https://livesplit.org/downloads/
 - Simple Shadows [On/Off]
     - This setting should read **Shadows** because, despite the implication, disabling it does not enable fancy shadows. It just turns off shadows altogether
 - Force GPU Command Sync [On/Off]
-    - When switched on, forces the game to wait for GPU frame tasks to be flushed from the driver before proceeding. Having this on or off can have different effects on different configurations. This is not V-sync. [^gpu_sync]
+    - When switched on, forces the game to wait for GPU frame tasks to be flushed from the driver before proceeding. Having this on or off can have different effects on different configurations. This is not V-sync.
     - **If you do not have performance issues then there is no reason to toggle this setting**
     - **If you have performance issues, this setting may or may not impact them**
 - Display FOV [47.5/74.0/90.0/110.0/120.0]
-    - Unlike most games this is a measure of Vertical FOV rather than Horizontal[^fov], so if you're used to adjusting FOV on a 16:9 monitor these numbers will likely be higher than you'd expect
+    - Unlike most games this is a measure of Vertical FOV rather than Horizontal, so if you're used to adjusting FOV on a 16:9 monitor these numbers will likely be higher than you'd expect
     - 74 VFOV is nearly equivalent to 90 HFOV so it's a good starting point
     - Note that you can set a custom FOV in `config.cfg` if necessary
 - Saturation Settings
     - Saturation [On/Off]
     - Power [1.0 - 4.0] [Default 1.5]
-    - Red Tint [0.03 - 1.00] [Default 0.03] [^redwhy]
+    - Red Tint [0.03 - 1.00] [Default 0.03]
     - Green Tint [0.00 - 1.00] [Default 0.00]
     - Blue Tint [0.00 - 1.00] [Default 0.00]
-[^examples]: TODO: Would be great to get screenshots to compare each of these settings
-[^gpu_sync]: TODO: This info is all paraphrased dev quotes, but there's probably a better way to explain it
-[^fov]: [Turok:Remastered FOV Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=1178024161)
-[^redwhy]: Is my game wack or is this legit?
 
 ### Audio
 - Sound Volume [0.0 - 1.0]
@@ -205,5 +189,19 @@ Get the latest stable version https://livesplit.org/downloads/
 ### Enter Cheat & Cheat Menu
 You can find a full list of cheats on the [Turok Fandom page](https://turok.fandom.com/wiki/Cheat_codes#Turok:_Dinosaur_Hunter) 
 
-[^formatting]
-[^formatting]: TODO: Do up a legend for formatting on this page and then make it consistent. Shit's all over the place
+[1] There is a discussion about whether increasing difficulty prior to intended deaths could result in a time save, but the ability to intentionally take damage in the lead-up to a known death as well as the high risk and cost of precise menu actions to change the difficulty up and then down again means that it's rarely investigated
+[2] Jeck: "AFAIK the only NPC that would benefit from a shorter aggro range would be marvin at godjump but I tested it there and he activates at the same distance regardless of the draw distance setting toggle"
+
+## TO-DO
+- [ ] Can you run older versions on GOG? Do we need to get GOG instructions on here?
+- [ ] Do up a legend for formatting on this page and then make it consistent. Shit's all over the place
+- [ ] Finish explaining Graphics settings
+- [ ] Add screenshots to compare each of the Graphics settings
+- [ ] Add config.cfg variable for each setting
+- [ ] Add a code snippet that you can add to your `config.cfg` to get "optimal" settings?
+- [ ] Confirm that a controller at 5.0 moves at the same speed as a keyboard
+- [ ] Do a proper turn acceleration test, not one hand-timed with a phone
+- [ ] Does this Project Collision impact enemy projectiles as well?
+- [ ] Do a proper test on how long from death to life with death cinematics on vs off
+- [ ] Is there a custom FOV limit?
+- [ ] Does anybody know why red tint is different from the others?
