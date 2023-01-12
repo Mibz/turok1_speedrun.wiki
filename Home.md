@@ -30,6 +30,7 @@ Don't hesitate to join us on <a href="https://discord.gg/C8vczW2">Discord</a> to
 - [Speedjump](tech-Speedjump)
 - [Ultra Hand](tech-Ultra_Hand)
 - [Weapon Swap Queuing](tech-Weapon_Swap_Queue)
+- [Zombie Mode](tech-Zombie_Mode)
 
 ## Resources
 - <a href="https://www.speedrun.com/turok1" target="_blank">speedrun.com</a>  
