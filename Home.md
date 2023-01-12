@@ -42,4 +42,4 @@ Don't hesitate to join us on <a href="https://discord.gg/C8vczW2">Discord</a> to
 - Smoke39's <a href="https://smoke39.github.io/turok/index.html" target="_blank">Modding Guide</a><br>This includes a lot of technical information about the game that can be useful to modders and speedrunners.
 
 ## TO-DO
-- [ ] Where can we fit a rules list that includes the game-wide rules and submission guidelines?
+- [ ] Add a rules list that includes the game-wide rules and video submission guidelines together
