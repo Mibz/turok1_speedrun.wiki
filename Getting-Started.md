@@ -11,7 +11,7 @@ Steam Deck is supported but no tests have yet been performed to know how well it
 
 ## Installation
 Purchase and install the game using <a href="https://store.steampowered.com/app/405820/" target="_blank">Steam</a>. There are no known regional differences
-The game offers English, English, Français, Deutsch, l'Italiano, and Español text language support.
+The game offers English, Français, Deutsch, l'Italiano, and Español text language support.
 
 ## In-Game Options
 Launch the game and select **Options** or ~~open **config.cfg** in the game's root directory~~. Note that the options discussed in the Mandatory section are only the ones that have a known impact on current routes. The remainder of options are discussed in the [Optional](Getting-Started#optional) section, but are generally personal preference
