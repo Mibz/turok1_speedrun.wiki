@@ -22,7 +22,7 @@ Campaigner
 [Ideally a step-by-step explanation of setup and execution]
 
 ### Other Info
-[Does this trick only work on specific versions?]
+- Zombie mode does not remove the backpack like a normal death
 
 ### Video
 [Link to a video of a guide would be great, but simply a video of it being used is fine too]

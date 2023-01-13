@@ -33,3 +33,6 @@ https://discord.com/channels/263758771073974273/263758796289998848/8932028383883
 
 ### Video
 [YouTube](https://www.youtube.com/watch?v=SkRxgITGAqs)
+
+## TO-DO
+- [ ] lol
