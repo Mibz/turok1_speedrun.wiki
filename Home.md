@@ -19,6 +19,10 @@ Don't hesitate to join us on <a href="https://discord.gg/C8vczW2">Discord</a> to
 - Any% N64
 
 ## Techniques
+- [Boss: Longhunter](boss_Longhunter)
+- [Boss: Mantis](boss_Mantis)
+- [Boss: Thunder](boss_Thunder)
+- [Boss: Campaigner](boss_Campaigner)
 - [Canyon Skip](tech_Canyon-Skip)
 - [Catacannon](tech_Catacannon)
 - [Chainjump](tech_Chainjump)
