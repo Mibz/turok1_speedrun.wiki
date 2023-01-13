@@ -79,3 +79,5 @@ To load a specific map, use the console command `map levels/[MAPID].map` where [
 
 ## TO-DO
 - [ ] Fill in some more new-player-friendly details on these maps
+- [ ] Fill in which Level each secret room is associated with
+- [ ] Fill in how cinematics are triggered, and why a map has to be loaded to view them
