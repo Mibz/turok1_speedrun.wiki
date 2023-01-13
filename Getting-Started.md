@@ -197,7 +197,7 @@ You can find a full list of cheats on the [Turok Fandom page](https://turok.fand
 - [ ] Do up a legend for formatting on this page and then make it consistent. Shit's all over the place
 - [ ] Finish explaining Graphics settings
 - [ ] Add screenshots to compare each of the Graphics settings
-- [ ] Add config.cfg variable for each setting
+- [ ] Add config.cfg variable for each setting https://smoke39.github.io/turok/console.html
 - [ ] Add a code snippet that you can add to your `config.cfg` to get "optimal" settings?
 - [ ] Confirm that a controller at 5.0 moves at the same speed as a keyboard
 - [ ] Do a proper turn acceleration test, not one hand-timed with a phone
