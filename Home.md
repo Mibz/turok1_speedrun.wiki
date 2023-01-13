@@ -38,7 +38,7 @@ Don't hesitate to join us on <a href="https://discord.gg/C8vczW2">Discord</a> to
 - Turok: Dinosaur Hunter on <a href="https://www.speedrun.com/turok1" target="_blank">speedrun.com</a>  
     - <a href="https://www.speedrun.com/turok1/guide/hesu4" target="_blank">Submission Guidelines for All Categories</a>
     - The Current Any% WR on <a href="https://www.speedrun.com/turok1/run/znjod88m" target="_blank">speedrun.com</a> and <a href="https://www.youtube.com/watch?v=TYGS0qpS3ZI" target="_blank">YouTube</a>  
-- [Fandom Wiki](https://turok.fandom.com/wiki/Turok:-Dinosaur-Hunter) for more general Turok information
+- [Fandom Wiki](https://turok.fandom.com/wiki/Turok:_Dinosaur_Hunter) for more general Turok information
 - Smoke39's <a href="https://smoke39.github.io/turok/index.html" target="_blank">Modding Guide</a><br>This includes a lot of technical information about the game that can be useful to modders and speedrunners.
 
 ## TO-DO
