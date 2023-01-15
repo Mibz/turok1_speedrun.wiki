@@ -24,3 +24,6 @@
 - [Waterhopping](tech_Waterhopping)
 - [Weapon Swap Queue](tech_Weapon-Swap-Queue)
 - [Zombie Mode](tech_Zombie-Mode)
+
+## TO-DO
+- [ ] Consolidate Dive Clip and Wulf Clip
