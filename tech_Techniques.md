@@ -3,7 +3,6 @@
 - [Boss: Mantis](boss_Mantis)
 - [Boss: Thunder](boss_Thunder)
 - [Boss: Campaigner](boss_Campaigner)
-- [Ammo Spawns](tech_Ammo-Spawns)
 - [Cannon](tech_Cannon)
 - [Canyon Skip](tech_Canyon-Skip)
 - [Ceiling Glide](tech_Ceiling-Glide)
