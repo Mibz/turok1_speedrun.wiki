@@ -19,24 +19,11 @@ Don't hesitate to join us on <a href="https://discord.gg/C8vczW2">Discord</a> to
 - Any% N64
 
 ## Techniques
+- [Techniques](tech_Techniques)
 - [Boss: Longhunter](boss_Longhunter)
 - [Boss: Mantis](boss_Mantis)
 - [Boss: Thunder](boss_Thunder)
 - [Boss: Campaigner](boss_Campaigner)
-- [Canyon Skip](tech_Canyon-Skip)
-- [Catacannon](tech_Catacannon)
-- [Chainjump](tech_Chainjump)
-- [Gate Clip](tech_Gate-Clip)
-- [Gate Skips](tech_Gate-Skip)
-- [Godjump](tech_Godjump)
-- [Load Warping](tech_Load-Warping)
-- [Puril Smash](tech_Puril-Smash)
-- [Quick Save/Load](tech_Quick-SaveLoad)
-- [Reset Wall Skip](tech_Reset-Wall-Skip)
-- [Speedjump](tech_Speedjump)
-- [Ultra Hand](tech_Ultra-Hand)
-- [Weapon Swap Queuing](tech_Weapon-Swap-Queue)
-- [Zombie Mode](tech_Zombie-Mode)
 
 ## Resources
 - Turok: Dinosaur Hunter on <a href="https://www.speedrun.com/turok1" target="_blank">speedrun.com</a>  
