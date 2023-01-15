@@ -11,6 +11,8 @@
 ## Video
 [Video tutorial, ideally with explanation and not just a crazy good run]
 
+https://www.youtube.com/watch?v=V-lqkChvufU
+
 ## TO-DO
 - [ ] Fill in text
 - [ ] Add pictures
