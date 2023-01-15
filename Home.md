@@ -47,3 +47,4 @@ Don't hesitate to join us on <a href="https://discord.gg/C8vczW2">Discord</a> to
 
 ## TO-DO
 - [ ] Add a rules list that includes the game-wide rules and video submission guidelines together
+- [ ] Create code to auto-generate [Categories](categories_Categories) and [Techniques](tech_Techniques)
