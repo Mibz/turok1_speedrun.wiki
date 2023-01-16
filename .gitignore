@@ -1,4 +1,4 @@
-.gitignore
+./.gitignore
 
 # Ignore all my temporary crap
 **/backups/**
