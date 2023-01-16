@@ -1,4 +1,4 @@
-If you just want to get up and running as quickly as possible to see if the game is for then you only need to follow what's listed under the **Mandatory** heading. Once you start completing runs you'll want to figure out which [category](Home#categories) you want to compete in, which **Patch** is optimal for that category, and install the **Optional** apps to begin tracking and optimizing your runs.
+If you just want to get up and running as quickly as possible to see if the game is for then you only need to follow what's listed under the **Mandatory** heading. Once you start completing runs you'll want to figure out which [category](categories_Categories) you want to compete in, which **Patch** is optimal for that category, and install the **Optional** apps to begin tracking and optimizing your runs.
 
 # Mandatory
 ## System Requirements
@@ -66,7 +66,7 @@ No patches are currently banned in any categories, but there are optimal and/or 
 If you're running a route on version 1.x you will need to manually limit your framerate to 62.4 FPS in order to be admitted to the leaderboards. The community has made <a href="https://www.msi.com/Landing/afterburner/graphics-cards" target="_blank">MSI Afterburner</a> the de facto frame limiter, but you're welcome to choose the one you prefer. Just note that many other tools do not support decimal places in their limiter. Runs done at less than 62.4 FPS are valid but, as game speed is tied to framerate, you're leaving time on the table
 
 **Install**
-The latest stable release should be downloaded directly from <a href="https://www.msi.com/Landing/afterburner/graphics-cards" target="_blank">MSI</a>
+- The latest stable release should be downloaded directly from <a href="https://www.msi.com/Landing/afterburner/graphics-cards" target="_blank">MSI</a>
 
 **Configure**
 - Open Settings [the gear icon] > Monitoring
@@ -94,7 +94,7 @@ Capping the FPS at 62.4 removes the advantage of higher refresh rate monitors wh
 
 ## LiveSplit
 ### Install
-Get the latest stable version https://livesplit.org/downloads/
+- Get the latest stable version https://livesplit.org/downloads/
 
 ### Configure
 - TODO: Clean up splits for current routes and upload them
