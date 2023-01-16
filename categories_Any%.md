@@ -12,6 +12,8 @@ Reset Wall Skip
 Version 1.4.6  
 41 splits  
 
+---
+
 ## Level 1: Hub Ruins
 ### 1. **Reset Wall Skip**
 - Run straight across the bridge and climb the wall, trying to collect all life force
@@ -59,6 +61,8 @@ Version 1.4.6
 - Run through the tunnel into the Hub area
 - Activate and enter the portal to [Level 3: Ancient City](levels_The-Ancient-City)
 
+---
+
 ## Level 3: Ancient City
 ### 9. **Roof**
 - Run straight ahead and then up the stairs on the right, turning around at the top
@@ -102,9 +106,13 @@ Version 1.4.6
 ### 14. **Enter Longhunter**
 - Turn around and grab the Tek Arrows on your way past the save point, over the pillars, and through the blue portal
 
-## 15. Boss 1: Longhunter
+---
+
+## 15. Longhunter
 - [Kill Longhunter](boss_Longhunter) and take the 2nd Level 5 Key
 - Run straight across the Hub to open and enter the portal to [Level 2: The Jungle](levels_The-Jungle)
+
+---
 
 ## Level 2: Jungle
 ### 16. **Caves**
@@ -140,6 +148,8 @@ Version 1.4.6
 - Turn right and activate the portal to [Level 4: The Ruins](levels_The-Ruins) then head for the save point and save your game. This will be your `The Hub` save.
 - Run across the hub, activate the portal to [Level 5: The Catacombs](levels_The-Catacombs) and enter it
 
+---
+
 ## Level 5: Catacombs
 ### 18. **Catacombs**
 - Enter the catacomb and [Ceiling Glide](tech_Ceiling-Glide) your way down the stairs.
@@ -155,6 +165,8 @@ Version 1.4.6
 - Clip down to the bottom, enter the cave, follow it to the save point and save your game. This will be your `The Catacombs` save
 - Load your `The Hub` save
 - Enter the portal to [Level 4: The Ruins](levels_The-Ruins) and [load warp](tech_Load-Warping) your `The Catacombs` save
+
+---
 
 ## Level 4: Ruins
 ### 19. **Cave**
@@ -187,6 +199,8 @@ Version 1.4.6
 ### 24. **Enter Treetop Village**
 - Jump across the pillars and enter the blue portal
 - Activate and enter the portal to [Level 6: The Treetop Village](levels_The-Treetop-Village)
+
+---
 
 ## Level 6: Treetop Village
 ### 25. **Jumps**
@@ -230,6 +244,8 @@ Version 1.4.6
 - Enter the portal to [Level 4: The Ruins](levels_The-Ruins) and [load warp](tech_Load-Warping) your `The Treetop Village` save
 - Immediately re-enter the portal to go back to Hub Ruins
 - Activate and enter the portal to [Level 7: The Lost Land](levels_The-Lost-Land)
+
+---
 
 ## Level 7: Lost Land
 ### 29. **Portal**
@@ -275,11 +291,13 @@ Version 1.4.6
 - Once you respawn, save your game. This will be your `The Lost Land 2` save.
 - Load your `The Catacombs` save.
 - Enter the portal to [Mantis](boss_Mantis) and [load warp](tech_Load-Warping) your `The Lost Land 2` save
-
-## 35. Boss 2: Mantis
+---
+## 35. Mantis
 - [Kill Mantis](boss_Mantis) and take the 5th Level 8 Key
 - Activate and enter the elevator for [Level 8: The Final Confrontation](levels_The-Final-Confrontation)
     - If your health is low after Mantis and you think you may die before the first portal of FC, [load warp](tech_Load-Warping) your `The Lost Land 1` save during the transition at the bottom of the elevator
+
+---
 
 ## Level 8: Final Confrontation
 ### 36. **Portal 1**
@@ -326,11 +344,18 @@ Version 1.4.6
 - Ride the levitator up to the Bridge of Dicks™ and follow the path, taking the elevator at the end
 - Enter the teleporter
 
+---
+
 ## 40. Boss 3: Thunder
 - [Kill Thunder](boss_Thunder)
 
+---
+
 ## 41. Boss 4: The Campaigner
 - Follow the path and [kill the Campaigner](boss_Campaigner)
+
+---
+---
 
 # Deprecated Routes
 - 1.4.6 Catacannon (43 split)
