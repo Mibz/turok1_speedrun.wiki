@@ -17,7 +17,7 @@ Maps are split into four main categories:
 - Secret Rooms
     - These are the areas within the "loose" blue portals found in the game
 - Cinematics
-    - Every cinematic in the game (and title screen) has its own associated map
+    - Every cinematic in the game, including the title screen and end credits, is a scripted event within the game engine so some of them require their own maps
 
 To load a specific map, use the console command `map levels/[MAPID].map` where [MAPID] is the Map ID listed below. For example, if you want to load the start of [The Treetop Village](Treetop_Village.md), you'd use the command `map levels/level14.map`.
 
@@ -80,4 +80,3 @@ To load a specific map, use the console command `map levels/[MAPID].map` where [
 ## TO-DO
 - [ ] Fill in some more new-player-friendly details on these maps
 - [ ] Fill in which Level each secret room is associated with
-- [ ] Fill in how cinematics are triggered, and why a map has to be loaded to view them
