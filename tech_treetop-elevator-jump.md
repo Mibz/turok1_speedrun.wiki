@@ -12,4 +12,4 @@ The red circle is the texture you're looking for, and the crosshair is where the
 
 ### Video
 ![tech_treetop-elevator-jump](https://user-images.githubusercontent.com/3967178/212588872-f97687b9-e921-44f7-b236-60949407d602.gif)  
-[Full quality (Discord)](https://discord.com/channels/263758771073974273/263758796289998848/1064270058613919744)
+[Full quality (Download)](https://cdn.discordapp.com/attachments/263758796289998848/1064270057301086308/Treetop_Elevator_Jump.mp4)
