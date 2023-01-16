@@ -5,12 +5,6 @@
 # Add header
 $OUTPUT = "## Techniques`n"
 
-# Bosses aren't in alphabetical order and (hopefully) never change so we hardcode them here
-$OUTPUT += "- [Boss: Longhunter](boss_Longhunter)
-- [Boss: Mantis](boss_Mantis)
-- [Boss: Thunder](boss_Thunder)
-- [Boss: Campaigner](boss_Campaigner)`n"
-
 # Get list of files starting with "tech_", ignoring the file we want to create
 (Get-ChildItem tech_* -Exclude "tech_Techniques.md").Name | ForEach-Object -Process {
     # Iterate through the files and populate an object with the output
