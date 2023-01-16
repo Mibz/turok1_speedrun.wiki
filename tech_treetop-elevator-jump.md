@@ -11,4 +11,5 @@ Treetop Elevator Jump is a simple clip exiting the tree elevator in [The Treetop
 The red circle is the texture you're looking for, and the crosshair is where the platform should be when you jump
 
 ### Video
-https://discord.com/channels/263758771073974273/263758796289998848/1064270058613919744
+![tech_treetop-elevator-jump](https://user-images.githubusercontent.com/3967178/212588872-f97687b9-e921-44f7-b236-60949407d602.gif)  
+[Full quality (Discord)](https://discord.com/channels/263758771073974273/263758796289998848/1064270058613919744)
