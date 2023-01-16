@@ -11,7 +11,7 @@ Don't hesitate to join us on <a href="https://discord.gg/C8vczW2">Discord</a> to
 - [Any%](categories_Any%25)
 - [100%](categories_100%25)
 - [Any% Hardcore](categories_Any%25-Hardcore)
-- [Knife Only](categories_Knife-Only)
+- [Knife Only](categories_Any%25-Knife-Only)
 #### Individual Levels
 - [Time Trial](categories_Time-Trial)
 - [Individual Levels](levels_Levels)
