@@ -97,8 +97,9 @@ Version 1.4.6
 
 - Jump out of this room and head straight ahead, up some stairs, and across a large area
 - Jump onto the last tree on the left side and then up to the switch on the left to lower the pillars
-  - If you wanna be a baller you can try [Chainjumping](tech_Chainjump) up to the top of the pillars instead of hitting the switch
-- As the pillars are lowering you can attempt to [Chainjump](tech_Chainjump) up to a ledge and then fall down the back of the pillars to save time
+  - For maximum time save you can try [Chainjumping](tech_Chainjump) up to the very top of the pillars instead of hitting the switch, but this is a high risk, low reward technique
+- As the pillars are lowering, [Chainjump](tech_Chainjump) up to the ledge adjacent to the pillars and then fall down the back of the pillars
+  - Note that the Beginner Route strategy here is simply to wait for the pillars to fall, so there's no harm in attempting the Chainjump while you wait
 - Run straight through the temple but **keep to the left of the checkpoint to avoid triggering it**
 - Take the teleporter
 
@@ -411,18 +412,21 @@ Version 1.4.6
 
 # Beginner Route
 
-- Split 1, hub without reset wall/RWS
-- AC without chainjump
-- Longhunter as is, just take your time
-- Jungle before Ultra Hand
-- Catacombs without Catacannon
-- Ruins as is, just with a slow Canyon
-- Treetop without purlin launch or godcannon
-- Lost Land with a slow Alien Shot
-- Mantis as is
-- FC as is
-- Thunder as is, no zombie mode
-- Campaigner as is
+Adjust the following splits:
+
+- 1: Skip RWS (Requires additional splits)
+  - After collecting the 1st Level 2 key, immediately proceed through the pillars you just lowered
+  - Hit the switch on the ledge behind the building, then collect the 2nd Level 2 key
+  - Continue along the path
+- 10: Skip the chainjump, just wait for the pillars to drop
+- 17: Skip Ultra Hand?
+- 18: Skip Catacannon?
+- 26: Skip Purlin Smash?
+- 27: Skip Godcannon?
+- 30: Skip Grenade Shot, use explosive shells to kill aliens
+  - Immediately kill the alien at the start to raise the last pillar
+  - Jump onto the 2nd last pillar, then find and kill the remaining alien to raise it
+- 40: Don't attempt zombie mode on Thunder
 
 ---
 
