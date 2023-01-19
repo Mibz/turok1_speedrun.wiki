@@ -25,6 +25,22 @@ When you say "certain walls" is it always pillars?
 
 [Link to a video of a guide would be great, but simply a video of it being used is fine too]
 
+## Ancient City Pillar Skip
+
+[Rename this header to the trick or variation name. If the trick has multiple variations that don't deserve their own page then this header and everything under it should be used as a template for each variation]
+
+### Technique
+
+[Ideally a step-by-step explanation of setup and execution]
+
+### Other Info
+
+[Does this trick only work on specific versions?]
+
+### Video
+
+[Link to a video of a guide would be great, but simply a video of it being used is fine too]
+
 ## Lava Pillar Skip
 
 [Rename this header to the trick or variation name. If the trick has multiple variations that don't deserve their own page then this header and everything under it should be used as a template for each variation]
