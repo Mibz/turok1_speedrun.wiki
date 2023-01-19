@@ -331,7 +331,7 @@ Version 1.4.6
 - Perform [checkpoint skip](tech_Checkpoint-Skip#fortress) and keep heading East to hit the switch
 - Head back to the opening and up the ramps
 - Collect the 4th Level 8 Key and die to enemies
-- Once you respawn, save your game. This will be your `The Lost Land 2` save.
+- Once you respawn, equip the Fusion Cannon, and then save your game. This will be your `The Lost Land 2` save.
 - Load your `The Catacombs` save.
 - Enter the portal to [Mantis](boss_Mantis) and [load warp](tech_Load-Warping) your `The Lost Land 2` save
 
@@ -408,6 +408,22 @@ Version 1.4.6
 - Follow the path and [kill the Campaigner](boss_Campaigner)
 
 ---
+
+# Beginner Route
+
+- Hub without reset wall/RWS
+- AC without chainjump
+- Longhunter as is, just take your time
+- Jungle before Ultra Hand
+- Catacombs without Catacannon
+- Ruins as is, just with a slow Canyon
+- Treetop without purlin launch or godcannon
+- Lost Land with a slow Alien Shot
+- Mantis as is
+- FC as is
+- Thunder as is, no zombie mode
+- Campaigner as is
+
 ---
 
 # Deprecated Routes
