@@ -1,6 +1,6 @@
 # Sidebar
 
-[Home](Home)
+[Home](Home)  
 [Getting Started](Getting-Started)  
 [Categories](categories_Categories)  
 [Techniques](tech_Techniques)  
