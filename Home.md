@@ -10,6 +10,8 @@ Don't hesitate to join us on [Discord](https://discord.gg/C8vczW2") to ask any q
 
 ## Categories
 
+[Global Speedrunning Rules](categories_Game-Rules)
+
 ### PC (Turok: Remastered)
 
 #### Full Game
@@ -43,7 +45,3 @@ Don't hesitate to join us on [Discord](https://discord.gg/C8vczW2") to ask any q
   - The Current Any% WR on <a href="https://www.speedrun.com/turok1/run/znjod88m" target="_blank">speedrun.com</a> and <a href="https://www.youtube.com/watch?v=TYGS0qpS3ZI" target="_blank">YouTube</a>  
 - [Fandom Wiki](https://turok.fandom.com/wiki/Turok:_Dinosaur_Hunter) for more general Turok information
 - Smoke39's <a href="https://smoke39.github.io/turok/index.html" target="_blank">Modding Guide</a><br>This includes a lot of technical information about the game that can be useful to modders and speedrunners.
-
-## TO-DO
-
-- [ ] Add a rules list that includes the game-wide rules and video submission guidelines together
