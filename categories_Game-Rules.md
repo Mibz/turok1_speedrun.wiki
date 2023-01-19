@@ -12,6 +12,7 @@ All runs must follow the below ruleset. Where category-specific rules contradict
 - Any saves used in full-game runs must be created after the timer starts running
 - FPS must be displayed at all times for PC runs using version 1.4.6 or lower and can never exceed 62.4
   - See the [Getting Started](Getting-Started#fps-limiter) guide for instructions on how to accomplish this
+- FOV must be set to one of the five in-game options (47.5, 74.0, 90.0, 110.0, or 120.0) for PC runs
 
 ## Video Submission Guidelines
 

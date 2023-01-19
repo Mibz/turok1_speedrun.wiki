@@ -183,7 +183,7 @@ Capping the FPS at 62.4 removes the advantage of higher refresh rate monitors wh
 - Display FOV [47.5/74.0/90.0/110.0/120.0]
   - Unlike most games this is a measure of Vertical FOV rather than Horizontal, so if you're used to adjusting FOV on a 16:9 monitor these numbers will likely be higher than you'd expect
   - 74 VFOV is nearly equivalent to 90 HFOV so it's a good starting point
-  - Note that you can set a custom FOV in `config.cfg` if necessary
+  - Note that while you can set a custom FOV in `config.cfg`, using FOVs outside the five available in the menu will invalidate a run
 - Saturation Settings
   - Saturation [On/Off]
   - Power [1.0 - 4.0] [Default 1.5]
