@@ -11,9 +11,9 @@ The goal of Any% is to complete the game as quickly as possible
 
 # Current Route
 
-Reset Wall Skip  
-Version 1.4.6  
-41 splits  
+Version: 1.4.6  
+Splits: 41  
+Difficulty: Easy  
 
 ---
 
@@ -259,7 +259,7 @@ Version 1.4.6
 - Continue South and climb the ladder, then proceed West, jumping down to another village area
 - Continue West then take the teleporter in the large hut
 
-### 27. **God Jump**
+### 27. **Godcannon**
 
 - Pick up the explosive shells beside the teleporter and then proceed, hugging the right wall
 - Proceed East once the area opens up and then jump off the cliff heading Northeast
