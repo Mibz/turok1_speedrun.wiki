@@ -25,7 +25,7 @@ Version 1.4.6
 - Collect the 1st Level 2 Key in the center
 - Perform [Reset Wall Skip](tech_Chainjump#reset-wall-skip) but don't jump down
 - Jump across the stones and over the next pillars
-- Collect pistol [necessary?] and life force on the way to collect the 2nd Level 2 Key
+- Collect pistol and life force on the way to collect the 2nd Level 2 Key
 - Run back to the starting area and across it, collect shotgun and explosive shells
 - Climb 3 ladders
 - Jump gap as early as possible to collect 3rd Level 2 Key
@@ -93,7 +93,7 @@ Version 1.4.6
 - Enter the temple and touch the save point to update your checkpoint but do not save
 - Take the teleporter
 
-### 10. **Chain Jump**
+### 10. **Chainjump**
 
 - Jump out of this room and head straight ahead, up some stairs, and across a large area
 - Jump onto the last tree on the left side and then up to the switch on the left to lower the pillars
@@ -411,7 +411,7 @@ Version 1.4.6
 
 # Beginner Route
 
-- Hub without reset wall/RWS
+- Split 1, hub without reset wall/RWS
 - AC without chainjump
 - Longhunter as is, just take your time
 - Jungle before Ultra Hand
