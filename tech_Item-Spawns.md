@@ -1,3 +1,5 @@
+# Item Spawns
+
 7:48 PM]Jeck: AFAIK each ammo type is on a priority list to be spawned, with the strongest ammo types like explosive shells and fusion cannon shots being last on the list
 [7:48 PM]Pale: You need to be topped off on all ammo types in the thunder fight, to ensure you get explosive shell drops
 [7:48 PM]Jeck: so if you're full on one ammo type, it wont spawn
@@ -22,7 +24,7 @@
 [7:50 PM]Jeck: entering a boss fight with less than 100 health spawns health drops instead of ammo
 [7:50 PM]Jeck: but if you take damage DURING the fight, this doesn't happen
 [7:50 PM]Pale: yeah, the mantis and thunder fights have a lot of setting up going on in the background
-7:50 PM]Pale: yeah, as long as you are above 100 health when the items spawn, youre good 
+7:50 PM]Pale: yeah, as long as you are above 100 health when the items spawn, youre good
 [7:50 PM]Jeck: you want the shells to spawn in thunder so you can use them on campaigner
 [7:51 PM]Jeck: the nice thing about zombie mode is since he stands still, you can always guarantee your shots to hit
 [7:51 PM]Jeck: and he only needs like, 10-12 shots

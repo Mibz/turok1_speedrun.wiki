@@ -1,7 +1,11 @@
+# Any% Hardcore
+
 ## Overview
+
 The goal of Any% Hardcore is to complete the game as quickly as possible on Hardcore difficulty
 
 ## Rules
+
 - Time starts on new game and ends on final hit of the Campaigner
 - The entire game must be played on Hardcore difficulty
 - Any usage of mods, cheats or console commands automatically disqualifies the run
@@ -9,7 +13,7 @@ The goal of Any% Hardcore is to complete the game as quickly as possible on Hard
 - FPS must be displayed at all times for runs using version 1.4.6 or lower and can never exceed 62.4
 
 ## Routes
+
 ### Current
 
 ### Deprecated
-

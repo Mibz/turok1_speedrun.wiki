@@ -1,4 +1,7 @@
+# Cannon
+
 ## Overview
+
 Shoots you
 
 You have to be falling against a certain wall type to get caught  
@@ -11,28 +14,39 @@ You get shot perpendicular to the wall you're being detected on
 You have a slight amount of air control but not much  
 
 ## Catacannon
+
 Catacomb skip used in Any% route  
 
 ### Technique
 
 ## Godcannon
-Godcannon, replaced god jump in Treetop https://youtu.be/TYGS0qpS3ZI?t=1046
+
+Godcannon, replaced god jump in Treetop
+
+[Video](https://youtu.be/TYGS0qpS3ZI?t=1046)
 
 ### Technique
+
 [Ideally a step-by-step explanation of setup and execution]
 
 ## Monkey's Paw
+
 People asked for Jungle tech and they got it  
 Used to get level 4 key in Jungle  
-https://discord.com/channels/263758771073974273/263758796289998848/893202838388375612
+[Video](https://discord.com/channels/263758771073974273/263758796289998848/893202838388375612)
+
 ### Technique
+
 [Ideally a step-by-step explanation of setup and execution]
 
 ### Other Info
+
 [Does this trick only work on specific versions?]
 
 ### Video
+
 [YouTube](https://www.youtube.com/watch?v=SkRxgITGAqs)
 
 ## TO-DO
+
 - [ ] lol

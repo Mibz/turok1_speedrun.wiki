@@ -1,4 +1,7 @@
+# Zombie Mode
+
 ## Overview
+
 [Provide a brief summary of the trick, where it's used, how difficult it is, how much time can be saved, etc.]
 
 Any time the character goes below 0 health but can still move
@@ -16,13 +19,17 @@ Campaigner
         If you killed Thunder then the Thunder cutscene will play upon re-entering
 
 ## [Variation 1]
+
 [Rename this header to the trick or variation name. If the trick has multiple variations that don't deserve their own page then this header and everything under it should be used as a template for each variation]
 
 ### Technique
+
 [Ideally a step-by-step explanation of setup and execution]
 
 ### Other Info
+
 - Zombie mode does not remove the backpack like a normal death
 
 ### Video
+
 [Link to a video of a guide would be great, but simply a video of it being used is fine too]

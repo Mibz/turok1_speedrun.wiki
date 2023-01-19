@@ -3,7 +3,7 @@
 
 # Start building our output
 # Add header
-$OUTPUT = "## Techniques`n"
+$OUTPUT = "# Techniques`n`n"
 
 # Get list of files starting with "tech_", ignoring the file we want to create
 (Get-ChildItem tech_* -Exclude "tech_Techniques.md").Name | ForEach-Object -Process {
@@ -14,4 +14,4 @@ $OUTPUT = "## Techniques`n"
 }
 
 # Replace the existing file with our output
-$OUTPUT | Out-File -FilePath .\tech_Techniques.md
+($OUTPUT | Out-String).Trim() | Out-File -FilePath .\tech_Techniques.md

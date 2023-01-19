@@ -1,4 +1,5 @@
 # Level List
+
 1. [Hub Ruins](levels_Hub-Ruins)
 2. [The Jungle](levels_The-Jungle)
 3. [The Ancient City](levels_The-Ancient-City)
@@ -9,19 +10,22 @@
 8. [The Final Confrontation](levels_The-Final-Confrontation)
 
 # Maps
+
 Maps are split into four main categories:
+
 - Levels
-    - These are maps associated with a particular level ([Hub Ruins](levels_Hub-Ruins), [The Ancient City](levels_The-Ancient-City), etc.)
+  - These are maps associated with a particular level ([Hub Ruins](levels_Hub-Ruins), [The Ancient City](levels_The-Ancient-City), etc.)
 - Boss Fights
-    - Every boss fight has its own map
+  - Every boss fight has its own map
 - Secret Rooms
-    - These are the areas within the "loose" blue portals found in the game
+  - These are the areas within the "loose" blue portals found in the game
 - Cinematics
-    - Every cinematic in the game, including the title screen and end credits, is a scripted event within the game engine so some of them require their own maps
+  - Every cinematic in the game, including the title screen and end credits, is a scripted event within the game engine so some of them require their own maps
 
 To load a specific map, use the console command `map levels/[MAPID].map` where [MAPID] is the Map ID listed below. For example, if you want to load the start of [The Treetop Village](levels_Treetop-Village), you'd use the command `map levels/level14.map`.
 
 ## Map IDs  
+
 | Map ID | Type | Level Name | Details |  
 |:---:|:---|:---|:---|
 | level00 | Boss Fight | [The Final Confrontation](levels_The-Final-Confrontation) | Campaigner |  
@@ -78,5 +82,6 @@ To load a specific map, use the console command `map levels/[MAPID].map` where [
 | level51 | Cinematic | N/A | Sculptured Software logo |  
 
 ## TO-DO
+
 - [ ] Fill in some more new-player-friendly details on these maps
 - [ ] Fill in which Level each secret room is associated with
