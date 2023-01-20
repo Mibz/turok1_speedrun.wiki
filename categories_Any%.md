@@ -126,7 +126,7 @@ Difficulty: Easy
 ### 14. **Enter Longhunter**
 
 - Turn around and grab the Tek Arrows on your way past the save point
-- Collect a purple Life Force as your jump across the pillars and head through the blue portal
+- Collect two purple Life Force as you jump across the pillars and head through the blue portal
 
 ---
 
