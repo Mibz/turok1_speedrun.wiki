@@ -83,7 +83,8 @@ Difficulty: Easy
 - Jump into the water and head through the passage to the other side
 - Jump out of the water and up the stairs to the right
 - At the top turn around and follow the right wall
-- Grab the Tek Arrows to the left [unnecessary if you did not perform RWS]
+- Grab the Tek Arrows to the left
+  - You do not need to grab these Tek Arrows if you did not perform Reset Wall Skip
 - Hop up the small set of stairs then [Walljump](tech_Walljump) in the corner to proceed upwards
 - Run across the area, hopping up the stairs at the other end
 - Climb up the small temple in front of you by running to the opposite side of it
@@ -124,7 +125,8 @@ Difficulty: Easy
 
 ### 14. **Enter Longhunter**
 
-- Turn around and grab the Tek Arrows on your way past the save point, over the pillars, and through the blue portal
+- Turn around and grab the Tek Arrows on your way past the save point
+- Collect a purple Life Force as your jump across the pillars and head through the blue portal
 
 ---
 
@@ -419,6 +421,7 @@ Adjust the following splits:
   - Hit the switch on the ledge behind the building, then collect the 2nd Level 2 key
   - Continue along the path
 - 10: Skip the chainjump, just wait for the pillars to drop
+- 13: Gather the Life Force after Gate Skip
 - 17: Skip Ultra Hand?
 - 18: Skip Catacannon?
 - 26: Skip Purlin Smash?
