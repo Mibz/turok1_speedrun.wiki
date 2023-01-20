@@ -13,7 +13,6 @@
 - [Load Warping](tech_Load-Warping)
 - [One Shot](tech_One-Shot)
 - [Purlin Smash](tech_Purlin-Smash)
-- [Quick SaveLoad](tech_Quick-SaveLoad)
 - [Speedboost](tech_Speedboost)
 - [Speedjump](tech_Speedjump)
 - [Treetop Elevator Jump](tech_Treetop-Elevator-Jump)
