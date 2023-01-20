@@ -75,11 +75,11 @@ To load a specific map, use the console command `map levels/[MAPID].map` where [
 | level44 | Cinematic | N/A | Black screen |  
 | level45 | Cinematic | N/A | Acclaim logo |  
 | level46 | Cinematic | N/A | Iguana Entertainment logo |  
-| level47 | Training mode |  ? | ?
+| level47 | Level | Training | The level that loads when you click "Training" on the main menu |
 | level48 | Boss Fight | [The Ancient City](levels_The-Ancient-City) | Longhunter |  
 | level49 | Boss Fight | [The Catacombs](levels_The-Catacombs) | Mantis |  
-| level50 | Cinematic | ? | Enemy gallery |  
-| level51 | Cinematic | N/A | Sculptured Software logo |  
+| level50 | Cinematic | N/A | Enemy gallery<br><ul><li>Rotate with `a`/`d`<li>Change enemy with `q`/`e` or scrfoll wheel<li>LMB to exit</ul> |  
+| level51 | Cinematic | N/A | Sculptured Software logo<br>NOTE: This crashes my game, I don't know why |  
 
 ## TO-DO
 
