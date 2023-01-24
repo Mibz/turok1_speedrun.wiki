@@ -12,7 +12,7 @@
 - [Leovator](tech_Leovator)
 - [Load Warping](tech_Load-Warping)
 - [One Shot](tech_One-Shot)
-- [Purlin Smash](tech_Purlin-Smash)
+- [Purlin Toss](tech_Purlin-Toss)
 - [Speedboost](tech_Speedboost)
 - [Speedjump](tech_Speedjump)
 - [Treetop Elevator Jump](tech_Treetop-Elevator-Jump)
