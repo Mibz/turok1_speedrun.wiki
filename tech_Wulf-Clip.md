@@ -17,3 +17,6 @@
 ### Video
 
 [Link to a video of a guide would be great, but simply a video of it being used is fine too]
+
+3:10 PM]TheBellTolls: Good luck explaining wulf clip, because it's like "eh just throw yourself between these two walls and you might clip through"  
+[3:10 PM]Jeck: it's like dive clip but worse  
