@@ -1,6 +1,6 @@
 # Techniques
 
-- [Cannon](tech_Cannon)
+- [Cannonball](tech_Cannonball)
 - [Canyon Skip](tech_Canyon-Skip)
 - [Ceiling Glide](tech_Ceiling-Glide)
 - [Chainjump](tech_Chainjump)
