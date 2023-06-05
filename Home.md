@@ -2,7 +2,7 @@
 
 The goal of this wiki is to be a source of truth for Turok: Dinosaur Hunter. If you find any misinformation (or even just a typo) please submit an Issue or Pull Request to get it fixed.
 
-Don't hesitate to join us on [Discord](https://discord.gg/C8vczW2") to ask any questions you may have!
+Don't hesitate to join us on [Discord](https://discord.gg/C8vczW2) to ask any questions you may have!
 
 ## Getting Started with Speedrunning Turok: Dinosaur Hunter
 
