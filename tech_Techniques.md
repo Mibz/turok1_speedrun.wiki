@@ -9,6 +9,7 @@
 - [Godjump](tech_Godjump)
 - [Grenade Shot](tech_Grenade-Shot)
 - [Item Spawns](tech_Item-Spawns)
+- [Jemp](tech_Jemp)
 - [Leovator](tech_Leovator)
 - [Load Warping](tech_Load-Warping)
 - [One Shot](tech_One-Shot)
