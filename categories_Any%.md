@@ -11,14 +11,10 @@ The goal of Any% is to complete the game as quickly as possible
 
 # Current Route
 
-Version: 1.4.6  
-Splits: 41  
-
-## Notes
-
+- [Version 1.4.6](Downloads#146-aka-update-2) required
 - [Ammo, Health, and Life Force Management](tech_Item-Spawns) are crucial as there are a few areas, particularly boss fights, where you must have a certain amount of each in order for the run to continue being viable. These gates will be called out in the route.
-  - TODO: Consolidate them into a list and add it to the Tech page, have Jeck review.
-- Enemy movement is currently unpredictable and throughout the run there are enemies that will get in your way, or be at high risk of getting in your way. Some of these enemies will be called out in the guide if they're particularly high risk, but adapting to meandering enemies is a skill that will also have to be practiced.
+  - TODO: Consolidate them into a list and add it to the Tech page
+- Enemy movement is currently unpredictable and throughout the run there are enemies that will be at risk of getting in your way. Some of these enemies will be called out in the guide if they're particularly high risk, but adapting to meandering enemies is a skill that will also have to be practiced.
 
 ---
 
@@ -355,12 +351,14 @@ Splits: 41
 
 - Perform [Leovator](tech_Leovator) then head East into the fortress
 - Perform [checkpoint skip](tech_Checkpoint-Skip#fortress)
-  - If you have less than 60 life force at this point, you have the following options in ascending order of risk:
-    - 15 around the wall the switch opens. These are the lowest risk and the time loss is negligible if you need fewer than 8. Make sure you collect them prior to hitting the switch as you won't have time afterward.
-    - 4 around the 25 Health, North of the switch. Somewhat easy to collect without picking up the health, but the health may be necessary due to the detour
-    - 4 around the Tek Armour near the checkpoint. These are much quicker than the above, but they're much tighter to the Tek Armour
-    - 4 North Northeast of the Level 8 Key, near the Tek Armour. Riskier, as you're adding a missable jump
-    - 4 Northeast of the Level 8 Key, near the invincibility. If you're a little life force short but you're on WR pace then why not roll the dice by ignoring the other 4 stacks and send yourself towards the one around invincibility. Arguably the fastest of the bunch
+
+- **If you have less than 60 life force at this point, you have the following options in ascending order of risk:**
+  - 15 around the wall the switch opens. These are the lowest risk and the time loss is negligible if you need fewer than 8. Make sure you collect them prior to hitting the switch as you won't have time afterward.
+  - 4 around the 25 Health, North of the switch. This is the longest detour but is safer than the options below.
+  - 4 around the Tek Armour near the checkpoint. These are much quicker than the above, but they're much tighter to the Tek Armour.
+  - 4 North Northeast of the Level 8 Key, near the Tek Armour. Riskier, as you're adding a missable jump
+  - 4 Northeast of the Level 8 Key, near the invincibility. If you're a little life force short but you're on WR pace then why not roll the dice by ignoring the other 4 stacks and send yourself towards the one adjacent to invincibility?
+
 - Go East and hit the switch along the South wall
 - Run back to the new opening before it closes, then up the ramps
 - Collect the 4th Level 8 Key, the life force to gain an extra life, then die to enemies
@@ -457,13 +455,10 @@ Adjust the following splits:
   - Continue along the path
 - 10: Skip the chainjump, just wait for the pillars to drop
 - 13: Gather the Life Force after Gate Skip
-- 17: Skip Ultra Hand?
-- 18: Skip Catacannon?
-- 26: Skip Purlin Smash?
-- 27: Skip Godcannon?
-- 30: Skip Grenade Shot, use explosive shells to kill aliens
-  - Immediately kill the alien at the start to raise the last pillar
-  - Jump onto the 2nd last pillar, then find and kill the remaining alien to raise it
+- 17: Skip Caveskip
+- 18: Skip Catacannon
+- 26: Skip Purlin Smash
+- 27: Skip Godcannon
 - 40: Don't attempt zombie mode on Thunder
 
 ---
