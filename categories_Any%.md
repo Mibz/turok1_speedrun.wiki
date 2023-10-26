@@ -104,7 +104,7 @@ The goal of Any% is to complete the game as quickly as possible
 - After turning left, keep following the path upwards and through the checkpoint
 - Jump up the cliff to your right and proceed past the temple
 - Cross the rope bridge. The rope has no collision so you can cut the corner as long as you land on the bottom surface.
-- Enter the cave and follow the right wall until you see a secret area behind cave pillars. Use a Tek Arrow to break the pillars and collect all the Life Force in the area. Try not to collect the health because you've got a forced death coming up in Ancient city, nor the minigun for [ammo spawn](tech_Ammo-Spawns) reasons.
+- Enter the cave and follow the right wall until you see a secret area behind cave pillars. Use a Tek Arrow to break the pillars and collect all the Life Force in the area. Hug the outside wall to avoid the Tek Armour and jump over the health because you've got a forced death coming up in Ancient city, also avoid the Minigun in the middle for [ammo spawn](tech_Ammo-Spawns) reasons.
   - You will gain an extra life from the life force in this area and an additional ~40 towards the next one. Those lives won't be necessary for a while but this is a good spot to doublecheck your life force so far.
 - Continue to follow the right wall out of the cave, and jump straight down the cliff in front of you
 - Follow the right wall past the checkpoint, then follow the left wall to the 3rd Level 5 Key
