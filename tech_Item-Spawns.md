@@ -8,34 +8,57 @@ If your health is under 100 then there is a chance between 0-25% that health spa
 
 The ammo check is two parts. First is whether or not you have the weapon (which is why it's important to skip the Minigun in AC) and second is whether you're at or above a certain ammo threshold. If you do not have a weapon, or your ammo is at that threshold, then the ammo cannot spawn. Note that Tek Arrow ammo is checked for both types of arrows, so regular Arrows cannot spawn if your Tek Arrows are capped.
 
-Any ammo types under the threshold get added to a list and each is given a specific weight. A higher weight means higher chance of being picked. A random type is chosen from that list based on weight. The odds for a specific type can be calculated with (weight / sum of weights).
+Any ammo types under the threshold get added to a list and each is given a specific weight. A higher weight means higher chance of being picked. Note that small and large versions of the same ammo type (Like a single grenade and a box of grenades) are added to the list separately, each with their own weight. A random spawn is chosen from that list based on weight. The odds for a specific type can be calculated with (weight / sum of weights).
 
-## Example
+## Ammo Thresholds
 
-Rockets have a weight 100 while Fusion ammo has a weight of 60. So if you're not capped on either you have a (weight / sum of weights) > (100/160) > 62.5% chance of getting Rockets and a 37.5% chance of getting Fusion.
+| Type | Threshold |
+|:---|:---|
+| Tek Arrows | 15 |
+| Pistol/Rifle Ammo | 100 |
+| Shotgun Shells | 20 |
+| Explosive Shells | 10 |
+| Minigun | 500 |
+| Grenades | 20 |
+| Cells | 100 |
+| Rockets | 6 |
+| Fusion Cell | 2 |
 
-## Thresholds
-
-Tek Arrows: 15
-Pistol/Rifle Ammo: 100
-Shotgun Shells: 20
-Explosive Shells: 10
-Minigun: 500
-Grenades: 20
-Cells: 100
-Rockets: 6
-Fusion Cell: 2
-[TODO: Turn this into a table]
 [TODO: Verify whether these are the same as non-backpack max]
 
 ## Weights
 
-100: Rockets, Minigun
-60: Fusion, Small Cell, Grenade, Clip
-40: Grenade Box, Cell, Clip Box
-30: Explosive Shells
-20: Explosive Shell Box
-[TODO: Turn this into a table]
+| Weight | Ammo Spawns |
+|:--:|:---|
+| 100 | Rockets / Minigun |
+| 60 | Clip / Grenade / Small Cell / Fusion Cell|
+| 40 | Clip Box / Grenade Box / Cell |
+| 30 | Explosive Shells |
+| 20 | Explosive Shell Box |
+
+## Examples
+
+### Example 1
+
+Let's assume that Rockets and Fusion Cells are both below the threshold. Rockets have a weight 100 while Fusion ammo has a weight of 60, so our equations look like this:
+
+(weight / (sum of weights))
+
+(100 / (100 + 60)) = 0.625
+
+So we've got a 62.5% chance of getting Rockets and a 37.5% chance of getting Fusion.
+
+### Example 2
+
+Explosive Shells have a weight of 30, a box of them has a weight of 20, and Fusion has a weight of 60.
+
+(60 / (30 + 20 + 60)) = 0.545
+
+(30 / 110) = 0.272
+
+(20 / 110) = 0.181
+
+We have a 55% of getting Fusion Cells, 27% chance of Explosive Shells, and 18% chance of a box of Explosive Shells. You could also look at it as a 55% chance of Fusion Cells and 45% chance of either Explosive Shell spawn.
 
 ## Strats
 
