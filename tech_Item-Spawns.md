@@ -10,6 +10,8 @@ The ammo check is two parts. First is whether or not you have the weapon (which 
 
 Any ammo types under the threshold get added to a list and each is given a specific weight. A higher weight means higher chance of being picked. Note that small and large versions of the same ammo type (Like a single grenade and a box of grenades) are added to the list separately, each with their own weight. A random spawn is chosen from that list based on weight. The odds for a specific type can be calculated with (weight / sum of weights).
 
+The code for all of this logic can be found in `game.kpf\scripts\pickupSpawner.txt`
+
 ## Ammo Thresholds
 
 | Type | Threshold |
