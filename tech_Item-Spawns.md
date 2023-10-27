@@ -16,6 +16,8 @@ The code for all of this logic can be found in `game.kpf\scripts\pickupSpawner.t
 
 ## Ammo Thresholds
 
+The threshold for each type is the same as the default maximum ammo capacity without a backpack. This means that a player with a backpack can use a certain amount of ammo from a weapon without triggering item spawns for it.
+
 | Type | Threshold |
 |:---|:---|
 | Tek Arrows | 15 |
@@ -27,8 +29,6 @@ The code for all of this logic can be found in `game.kpf\scripts\pickupSpawner.t
 | Cells | 100 |
 | Rockets | 6 |
 | Fusion Cell | 2 |
-
-[TODO: Verify whether these are the same as non-backpack max]
 
 ## Weights
 
