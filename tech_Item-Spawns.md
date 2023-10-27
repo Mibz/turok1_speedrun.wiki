@@ -10,7 +10,7 @@ The ammo check is two parts. First is whether or not you have the associated wea
 
 Any ammo types under the threshold get added to a list and each is given a specific weight. A higher weight means higher chance of being picked. Note that small and large versions of the same ammo type (Like a single grenade and a box of grenades) are added to the list separately, each with their own weight.
 
-First the game decides whether to drop health or ammo, where the odds are 0-25% for health and the remainder being ammo. If health is selected, the health type mentioned above is automatically chosen and spawned. If ammo is selected, a random item is chosen from the ammo list based on weight. The odds for a specific item can be calculated with (weight / sum of weights).
+First the game decides whether to drop health or ammo, where the odds are 0-25% for health and the remainder being ammo. If health is selected, the health type mentioned above is automatically chosen and spawned. If ammo is selected, a random item is chosen from the ammo list based on weight. The odds for a specific item can be calculated with `(weight / sum of weights)`.
 
 The code for all of this logic can be found in `game.kpf\scripts\pickupSpawner.txt`
 
@@ -54,9 +54,9 @@ There are a couple hardcoded exceptions to item spawns:
 
 Let's assume that Rockets and Fusion Cells are both below the threshold. Rockets have a weight 100 while Fusion Cells have a weight of 60, so our equations look like this:
 
-(weight / (sum of weights))
+`(weight / (sum of weights))`
 
-(100 / (100 + 60)) = 0.625
+`(100 / (100 + 60)) = 0.625`
 
 We've got a 62.5% chance of getting Rockets and a 37.5% chance of getting Fusion Cells. We don't need to calculate the odds for Fusion Cells separately since there are only two options.
 
@@ -66,11 +66,11 @@ If we assume that Explosive Shells and Fusion Cells are both below the threshold
 
 Explosive Shells have a weight of 30, a box of them has a weight of 20, and Fusion Cells have a weight of 60.
 
-(60 / (30 + 20 + 60)) = 0.545
+`(60 / (30 + 20 + 60)) = 0.545`
 
-(30 / 110) = 0.272
+`(30 / 110) = 0.272`
 
-(20 / 110) = 0.181
+`(20 / 110) = 0.181`
 
 We have a 55% of getting Fusion Cells, 27% chance of Explosive Shells, and 18% chance of a box of Explosive Shells. You could also look at it as a 55% chance of Fusion Cells and 45% chance of either Explosive Shell spawn.
 
@@ -91,7 +91,7 @@ Following the previous method we come up with the following odds:
 | Explosive Shells | 20% |
 | Explosive Shell Box | 13% |
 
-But wait, those odds only apply if ammo is chosen to spawn! First we need to calculate the odds of health spawning.
+**But wait**, those odds only apply if ammo is chosen to spawn! First we need to calculate the odds of health spawning.
 
 `healthWeight = 25 - ((healthPercnt * 25) / 100)`
 
