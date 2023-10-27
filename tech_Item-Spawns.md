@@ -6,13 +6,27 @@ When it's time to spawn an item the game checks your health and your ammo when d
 
 If your health is under 100 then there is a chance between 0-25% that health spawns instead of ammo. The closer your health is to 100, the lower the odds on that scale. healthWeight = 25 - ((healthPercnt * 25) / 100) is the formula used. If your health is over 60 then a small health is chosen, otherwise a 25 health.
 
-The ammo check is two parts. First is whether or not you have the weapon (which is why it's important to skip the Minigun in AC) and second is whether you're at or above a certain ammo threshold [I think it's the non-backpack cap for that weapon but I'd have to double-check]. If you do not have a weapon, or your ammo is at that threshold, then the ammo cannot spawn. Note that Tek Arrow ammo is checked for both types of arrows, so regular Arrows cannot spawn if your Tek Arrows are capped.
+The ammo check is two parts. First is whether or not you have the weapon (which is why it's important to skip the Minigun in AC) and second is whether you're at or above a certain ammo threshold. If you do not have a weapon, or your ammo is at that threshold, then the ammo cannot spawn. Note that Tek Arrow ammo is checked for both types of arrows, so regular Arrows cannot spawn if your Tek Arrows are capped.
 
 Any ammo types under the threshold get added to a list and each is given a specific weight. A higher weight means higher chance of being picked. A random type is chosen from that list based on weight. The odds for a specific type can be calculated with (weight / sum of weights).
 
 ## Example
 
-Rockets have a weight 100 while Fusion ammo has a weight of 60. So if you're not capped on either you have a (weight / sum of weights) > (100/160) > 62.5% chance of getting a Rockets and a 37.5% chance of getting Fusion.
+Rockets have a weight 100 while Fusion ammo has a weight of 60. So if you're not capped on either you have a (weight / sum of weights) > (100/160) > 62.5% chance of getting Rockets and a 37.5% chance of getting Fusion.
+
+## Thresholds
+
+Tek Arrows: 15
+Pistol/Rifle Ammo: 100
+Shotgun Shells: 20
+Explosive Shells: 10
+Minigun: 500
+Grenades: 20
+Cells: 100
+Rockets: 6
+Fusion Cell: 2
+[TODO: Turn this into a table]
+[TODO: Verify whether these are the same as non-backpack max]
 
 ## Weights
 
