@@ -35,6 +35,7 @@ The code for all of this logic can be found in `game.kpf\scripts\pickupSpawner.t
 | 100 | Rockets / Minigun |
 | 60 | Clip / Grenade / Small Cell / Fusion Cell|
 | 40 | Clip Box / Grenade Box / Cell |
+| 33 | Arrows |
 | 30 | Explosive Shells |
 | 20 | Explosive Shell Box |
 
