@@ -1,33 +1,34 @@
 # Item Spawns
 
-7:48 PM]Jeck: AFAIK each ammo type is on a priority list to be spawned, with the strongest ammo types like explosive shells and fusion cannon shots being last on the list
-[7:48 PM]Pale: You need to be topped off on all ammo types in the thunder fight, to ensure you get explosive shell drops
-[7:48 PM]Jeck: so if you're full on one ammo type, it wont spawn
-[7:48 PM]Mibz: Ooooooooh
-[7:48 PM]Pale: ensure? insure?
-[7:48 PM]Jeck: same with the mantis fight
-[7:48 PM]Pale: ive been out of school too long
-[7:48 PM]Jeck: afaik fusion cannon shots are hardcoded not to spawn in thunder
-[7:48 PM]Jeck: hence why it goes to shells next
-[7:48 PM]Pale: correct
-[7:49 PM]Pale: which is funny
-[7:49 PM]Mibz: What spawns if you're full on everything?
-[7:49 PM]Pale: you get it in mantis, but not thunder
-[7:49 PM]Jeck: Explosive shells
-[7:49 PM]Jeck: or fusion cannon shots
-[7:49 PM]Jeck: I can't quite remember the exact tiering
-[7:49 PM]Jeck: going into mantis with full ammo gives FC shots
-[7:49 PM]Pale: doesnt health have prio over ammo?
-[7:49 PM]Jeck: Oh yeah it does
-[7:49 PM]Jeck: that's super important as well
-[7:50 PM]Mibz: Bwoah
-[7:50 PM]Jeck: entering a boss fight with less than 100 health spawns health drops instead of ammo
-[7:50 PM]Jeck: but if you take damage DURING the fight, this doesn't happen
-[7:50 PM]Pale: yeah, the mantis and thunder fights have a lot of setting up going on in the background
-7:50 PM]Pale: yeah, as long as you are above 100 health when the items spawn, youre good
+tl;dr: Have all other ammo types maxed and 100+ health to guarantee a specific ammo spawn, otherwise it's an odds game.
+
+When it's time to spawn an item the game checks your health and your ammo when deciding what to spawn.
+
+If your health is under 100 then there is a chance between 0-25% that health spawns instead of ammo. The closer your health is to 100, the lower the odds on that scale. healthWeight = 25 - ((healthPercnt * 25) / 100) is the formula used. If your health is over 60 then a small health is chosen, otherwise a 25 health.
+
+The ammo check is two parts. First is whether or not you have the weapon (which is why it's important to skip the Minigun in AC) and second is whether you're at or above a certain ammo threshold [I think it's the non-backpack cap for that weapon but I'd have to double-check]. If you do not have a weapon, or your ammo is at that threshold, then the ammo cannot spawn. Note that Tek Arrow ammo is checked for both types of arrows, so regular Arrows cannot spawn if your Tek Arrows are capped.
+
+Any ammo types under the threshold get added to a list and each is given a specific weight. A higher weight means higher chance of being picked. A random type is chosen from that list based on weight. The odds for a specific type can be calculated with (weight / sum of weights).
+
+## Example
+
+Rockets have a weight 100 while Fusion ammo has a weight of 60. So if you're not capped on either you have a (weight / sum of weights) > (100/160) > 62.5% chance of getting a Rockets and a 37.5% chance of getting Fusion.
+
+## Weights
+
+100: Rockets, Minigun
+60: Fusion, Small Cell, Grenade, Clip
+40: Grenade Box, Cell, Clip Box
+30: Explosive Shells
+20: Explosive Shell Box
+[TODO: Turn this into a table]
+
+## Strats
+
 [7:50 PM]Jeck: you want the shells to spawn in thunder so you can use them on campaigner
-[7:51 PM]Jeck: the nice thing about zombie mode is since he stands still, you can always guarantee your shots to hit
+
 [7:51 PM]Jeck: and he only needs like, 10-12 shots
+
 [7:51 PM]Jeck: so 3 small shell pickups are all you need
+
 [7:51 PM]Pale: Yeah, you want to top off in the thunder fight, since you dont get explosive shells in the long hall before campaigner
-[7:51 PM]Pale: its the only thing you dont get lol
