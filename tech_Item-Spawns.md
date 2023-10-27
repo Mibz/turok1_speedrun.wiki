@@ -6,7 +6,7 @@ When it's time to spawn an item the game checks your health and your ammo when d
 
 If your health is under 100 then there is a chance between 0-25% that health spawns instead of ammo. The closer your health is to 100, the lower the odds on that scale. healthWeight = 25 - ((healthPercnt * 25) / 100) is the formula used. If your health is over 60 then a small health is chosen, otherwise a 25 health.
 
-The ammo check is two parts. First is whether or not you have the weapon (which is why it's important to skip the Minigun in AC) and second is whether you're at or above a certain ammo threshold. If you do not have a weapon, or your ammo is at that threshold, then the ammo cannot spawn. Note that Tek Arrow ammo is checked for both types of arrows, so regular Arrows cannot spawn if your Tek Arrows are capped.
+The ammo check is two parts. First is whether or not you have the weapon (which is why it's important to skip the Minigun in AC) and second is whether you're at or above a certain ammo threshold. If you do not have a weapon, or your ammo is at that threshold, then the ammo cannot spawn.
 
 Any ammo types under the threshold get added to a list and each is given a specific weight. A higher weight means higher chance of being picked. Note that small and large versions of the same ammo type (Like a single grenade and a box of grenades) are added to the list separately, each with their own weight. A random spawn is chosen from that list based on weight. The odds for a specific type can be calculated with (weight / sum of weights).
 
