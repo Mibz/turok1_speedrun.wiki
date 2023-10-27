@@ -10,7 +10,7 @@ The ammo check is two parts. First is whether or not you have the associated wea
 
 Any ammo types under the threshold get added to a list and each is given a specific weight. A higher weight means higher chance of being picked. Note that small and large versions of the same ammo type (Like a single grenade and a box of grenades) are added to the list separately, each with their own weight.
 
-First the game decides whether to drop health or ammo, where the odds are 0-25% for health and the remainder being ammo. If health is selected, the health type mentioned above is automatically picked and spawned. If ammo is selected, a random item is chosen from the ammo list based on weight. The odds for a specific item can be calculated with (weight / sum of weights).
+First the game decides whether to drop health or ammo, where the odds are 0-25% for health and the remainder being ammo. If health is selected, the health type mentioned above is automatically chosen and spawned. If ammo is selected, a random item is chosen from the ammo list based on weight. The odds for a specific item can be calculated with (weight / sum of weights).
 
 The code for all of this logic can be found in `game.kpf\scripts\pickupSpawner.txt`
 
