@@ -17,7 +17,7 @@ The code for all of this logic can be found in `game.kpf\scripts\pickupSpawner.t
 | Type | Threshold |
 |:---|:---|
 | Tek Arrows | 15 |
-| Pistol/Rifle Ammo | 100 |
+| Bullet Clips | 100 |
 | Shotgun Shells | 20 |
 | Explosive Shells | 10 |
 | Minigun | 500 |
@@ -49,9 +49,11 @@ Let's assume that Rockets and Fusion Cells are both below the threshold. Rockets
 
 (100 / (100 + 60)) = 0.625
 
-So we've got a 62.5% chance of getting Rockets and a 37.5% chance of getting Fusion.
+We've got a 62.5% chance of getting Rockets and a 37.5% chance of getting Fusion. We don't need to calculate the odds for Fusion separately since there are only two options.
 
 ### Example 2
+
+If we assume that Explosive Shells and Fusion Cells are both below the threshold then it seems like the same scenario as Example 1, but the fact that there are two distinct Explosive Shell drops forces us to do an additional calculation.
 
 Explosive Shells have a weight of 30, a box of them has a weight of 20, and Fusion has a weight of 60.
 
