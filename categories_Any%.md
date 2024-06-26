@@ -11,6 +11,10 @@ The goal of Any% is to complete the game as quickly as possible
 
 # Current Route
 
+- Video of Current WR
+
+[![Video of Current WR](https://img.youtube.com/vi/YCiwSNdqSVk/0.jpg)](https://www.youtube.com/watch?v=YCiwSNdqSVk "Video of Current WR")
+
 - [Version 1.4.6](Downloads#146-aka-update-2) required
 - [Ammo, Health, and Life Force Management](tech_Item-Spawns) are crucial as there are a few areas, particularly boss fights, where you must have a certain amount of each in order for the run to continue being viable. These gates will be called out in the route.
   - TODO: Consolidate them into a list and add it to the Tech page
