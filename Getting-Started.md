@@ -156,20 +156,21 @@ Capping the FPS at 62.4 removes the advantage of higher refresh rate monitors wh
 ### Graphics
 
 - FXAA Antialiasing [On/Off]
-  - TODO:
+  - Enables FXAA antialiasing
+  - [TODO: Get comparison screenshots]
 - Bloom [On/Off]
-  - TODO:
+  - [TODO: Get comparison screenshots]
 - Light Scatter [On/Off]
-  - TODO:
+  - [TODO: Get comparison screenshots]
 - Use Occlusion Queries [On/Off]
   - Dev comment: "Will request information from the GPU about what meshes it drew the last frame. Turning it off reduces information asked from the drivers, and what the drivers need to pull over the system BUS, at the cost of more vertex data needed to be push per frame"
   - The impact of this setting will depend on whether or not you have a bottleneck, as well as where that bottleneck is
   - **If you do not have performance issues then there is no reason to toggle this setting**
   - **If you have performance issues, this setting may or may not impact them**
 - Water Refraction [On/Off]
-  - TODO:
+  - [TODO: Get comparison screenshots]
 - Water Reflection [On/Off]
-  - TODO:
+  - [TODO: Get comparison screenshots]
 - Simple Shadows [On/Off]
   - This setting should read **Shadows** because, despite the implication, disabling it does not enable fancy shadows. It just turns off shadows altogether
 - Force GPU Command Sync [On/Off]
