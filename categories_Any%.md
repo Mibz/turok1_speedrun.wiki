@@ -25,20 +25,22 @@ The goal of Any% is to complete the game as quickly as possible
 
 ### [**Reset Wall Skip**](https://youtu.be/YCiwSNdqSVk?si=ExDpNUjIWlIum9LY&t=4)
 
-- Run straight across the bridge and climb the wall, trying to collect some life force (you will need to collect a certain amount by a certain point in the game or a Game Over will result)
-  - [TODO: Which point?]
+- Run straight across the bridge and climb the wall, trying to collect most of the life force along the way
 - Press the switch to the left of the Key, then collect the 1st Level 2 Key in the center
-- Perform [Reset Wall Skip](tech_Chainjump#reset-wall-skip) and hit the switch behind the pillars. Try to hit the switch mid-air and jump back to the pillars to avoid having to wait for the pillars to fall.
-  - [TODO: How long do the pillars take to fall?]
+- Perform [Reset Wall Skip](tech_Chainjump#reset-wall-skip) and hit the switch behind the pillars. Try to hit the switch mid-air and jump back to the pillars to avoid having to wait for the pillars to fall. It's a ~5 second time loss if you fall.
+- Head back towards the first switch you hit and collect the pistol and life force on your way to collect the 2nd Level 2 Key in the hut
+- Backtrack to the starting area and run straight across it
 
-  If you don't want to CMC:
+  If you don't want to do Reset Wall Skip:
   - After collecting the 1st Level 2 key, immediately proceed through the pillars you just lowered
   - Hit the switch on the ledge behind the building, then collect the 2nd Level 2 key
-  - Continue along the path, up the reset wall, kill the Purlin, and take the teleporter [TODO: Verify this path]
+  - Continue along the path and take the teleporter at the end
+  - Jump along the pillars and cliff face to the checkpoint
+  - Climb the vine wall, kill the Purlin, follow the path to the save point then turn right into the area with lava
+  - Kill the enemy on the right to raise the last pillar and jump on it as it's rising (if you don't make it in time, kill the enemy on the left and use that pillar), then take the teleporter
+  - Hit the switch, wait for the pillars to drop, then turn left
 
-- Head back towards the first switch you hit and collect the pistol and life force on your way to collect the 2nd Level 2 Key in the hut
-- Backtrack to the starting area and run straight across it, collect shotgun and explosive shells
-- Climb the 3 ladders and run up the cliff
+- Collect the shotgun and explosive shells before climbing the 3 ladders and run up the cliff
 - Jump the gap as early as possible to collect 3rd Level 2 Key
 - Climb the vine wall and proceed through the cave to the teleporter
   - You can use some of your explosive shells to kill Leapers that get in your way but make sure you leave one explosive shell available for later
