@@ -259,7 +259,7 @@ The goal of Any% is to complete the game as quickly as possible
 - Head straight through the ruin and perform [Checkpoint Skip](tech_Checkpoint-Skip#ruins)
 - Continue through the ruin, keep avoiding the Tek Arrows on your way to [one-shot](tech_One-Shot) the Purlin and lower the pillars
 - Jump on the far right pillar as it lowers in order to get on top of the adjacent wall and then jump up to upper level
-  - If you fail this jump then just take the stairs up [TODO: How much time does this save?]
+  - If you fail this jump then just take the stairs up, losing ~3 seconds
 - Collect the 2nd Level 6 Key and fall into the pit to die
 - Head back into the structure from last split and take the teleporter
 
@@ -267,7 +267,7 @@ The goal of Any% is to complete the game as quickly as possible
 
 - [One-shot](tech_One-Shot) the High Priest behind you to lower the pillars, and then do the same for the High Priest behind him
 - Jump on the pillars as they lower to get on the platform and collect the 3rd Level 6 Key
-  - If you fail this jump then just take the stairs up [TODO: How much time does this save?]
+  - If you fail this jump then just take the stairs up, losing ~3 seconds
 - Take the teleporter
 
 ### [**Enter Treetop Village**](https://youtu.be/YCiwSNdqSVk?si=ExDpNUjIWlIum9LY&t=777)
