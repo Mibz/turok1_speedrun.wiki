@@ -221,9 +221,6 @@ The goal of Any% is to complete the game as quickly as possible
 - Turn right and follow the ledge, entering the first area on your right
 - Perform [Catacannon](tech_Cannon#catacannon) and proceed forward
   - If you accidentally grabbed the Minigun in Ancient City you should acquire ammo for it in this hallway which should bring you up to max
-
-  If you don't want to Catacannon:
-  - [TODO: Add alt route]
 - Head to the left side of the temple, then jump and climb up the centre to collect the 1st Level 6 Key
 - Jump South down to the switch and purple life force, then make your way South through the tunnel
 - Jump from the ledge to the first perpendicular walkway and head East
