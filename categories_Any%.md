@@ -159,7 +159,7 @@ The goal of Any% is to complete the game as quickly as possible
 ### [**Caves**](https://youtu.be/YCiwSNdqSVk?si=ExDpNUjIWlIum9LY&t=368)
 
 - Run straight ahead, jump up the small cliff, and then follow the path until a cliff appears on your right
-- Jump the gap to the opposite cliff and perform [Jemp](tech_Jemp) to continue South on the log path until it ends [TODO: How much time does this save?]
+- Jump the gap to the opposite cliff and perform [Jemp](tech_Jemp) to continue South on the log path until it ends. This saves ~4 seconds compared to running around
 
   If you don't want to do Jemp:
   - Run around the cliff and onto the log path
@@ -180,28 +180,28 @@ The goal of Any% is to complete the game as quickly as possible
 ### [**Enter Catacombs**](https://youtu.be/YCiwSNdqSVk?si=ExDpNUjIWlIum9LY&t=503)
 
 - Follow the path straight past the pillars, keeping left
-- Perform [Cliff Skip](tech_Chainjump#cliffskip) on the ledge to the left [TODO: How much time does this save?]
+- Perform [Cliff Skip](tech_Chainjump#cliffskip) on the ledge to the left. This saves ~21 seconds compared to running around
 
   If you don't want to do Cliff Skip:
   - After the narrow ledge you'll turn left. Run straight until you're forced left, but stay close to the wall while rocks fall
   - After turning left, keep following the path upwards and through the checkpoint
   - Jump up the cliff to your right and proceed past the temple
-- Cross the rope bridge. The rope has no collision from the outside [TODO: Confirm it's one-way] so you can cut the corner as long as you land on the bottom surface
-- Enter the cave and follow the right wall until you see a secret area behind cave pillars. Use a Tek Arrow to break the pillars and collect all the Life Force in the area. Avoid the Minigun in the middle for [ammo spawn](tech_Ammo-Spawns) reasons but the run isn't dead if you accidentally grab it
+- Cross the rope bridge
+  - The rope has no collision from the outside so you can cut the corner onto the bridge very aggressively
+- Enter the cave and follow the right wall until you see a secret area behind cave pillars. Use a Tek Arrow to break the pillars and collect all 100 Life Force in the area to gain your first extra life. Avoid the Minigun in the middle for [ammo spawn](tech_Ammo-Spawns) reasons but the run isn't dead if you accidentally grab it
   - If you're doing Jungle before Ancient City then hug the outside wall to avoid the Tek Armour and jump over the health because you've got a forced death coming up in Ancient City. Otherwise feel free to collect both
-  - You should gain an extra life from the life force in this area towards the next one. Those lives won't be necessary for a while but this is a good spot to check your life force so far. [TODO: How much LF is actually in there? How much do we need by this point if we're doing AC/Jungle first?]
 - Continue to follow the right wall out of the cave, and jump straight down the cliff in front of you
 - Follow the right wall past the checkpoint, then follow the left wall to the 3rd Level 5 Key
 - Perform [Cave Skip](tech_Chainjump#caveskip) to collect the Key then run up the path and into the portal to Hub Ruins
 
   If you don't want to do Cave Skip:
-  - Perform [Ultra Hand](tech_Ultra-Hand) to collect the key [TODO: Verify this path]
+  - Perform [Ultra Hand](tech_Ultra-Hand) to collect the key
   - Run North East and then jump down the underwater tunnel to the bottom and enter the cave
   - Follow the cave path all the way to the exit
   - Turn left, jump up the wood pillars, through the cave and into the blue portal to Hub Ruins
 
   If you don't want to do Ultra Hand:
-  - Follow the same path as above but collect the Key after exiting the cave, then enter the blue portal
+  - Follow the same path as above but collect the Key after exiting the cave, then backtrack to enter the blue portal
 
 - Turn right and activate the portal to [Level 4: The Ruins](levels_The-Ruins) on your way to the save point
 - Save your game, this will be your `The Hub` save
