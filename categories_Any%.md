@@ -394,7 +394,7 @@ The goal of Any% is to complete the game as quickly as possible
 
 **Ideally you will have 60 life force entering this split, but you can get by with 45. Less than that and you're choosing between the risk of a Game Over or a 15s+ time loss.**
 
-- Perform [Leovator](tech_Leovator) then head East into the fortress [TODO: How much time does this save?]
+- Perform [Leovator](tech_Leovator) to save ~3 seconds then head East into the fortress
 - Perform [checkpoint skip](tech_Checkpoint-Skip#fortress)
 
 - **If you have less than 60 life force at this point then you have the following options in ascending order of risk:**
@@ -418,7 +418,7 @@ The goal of Any% is to complete the game as quickly as possible
 
 - [Kill Mantis](boss_Mantis) and take the 5th Level 8 Key
 - Activate and enter the elevator for [Level 8: The Final Confrontation](levels_The-Final-Confrontation)
-  - If your health is low after Mantis and you think you may die before the first portal of FC, [load warp](tech_Load-Warping) your `The Lost Land 1` save during the transition at the bottom of the elevator [TODO: How much time does this lose?]
+  - If your health is low after Mantis and you think you may die before the first portal of FC, [load warp](tech_Load-Warping) your `The Lost Land 1` save during the transition at the bottom of the elevator, losing ~2 seconds
 
 ---
 
