@@ -324,7 +324,8 @@ The goal of Any% is to complete the game as quickly as possible
   - Run down the path, losing ~10 seconds
 - Head Northwest past the huts and follow the path West to enter the cave
 - Touch the save point to update your checkpoint but do not save
-- Do not collect the Backpack [TODO: Is the run dead if you do?]
+- Do not collect the Backpack
+  - If you accidentally collect the backpack you can keep going, just finish the level normally after collecting the 3rd Level 7 Key instead of jumping off the cliff
 - [One-shot](tech_One-Shot) the Purlin and continue past the pillars
 - Enter the village area and jump onto the teleporter pillar (but not the teleporter) then up to the hut to collect the 2nd Level 7 Key
   - If you accidentally take the teleporter before grabbing the key, just go back and get it, losing ~6 seconds
