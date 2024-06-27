@@ -13,11 +13,21 @@ You have to be falling against a certain wall type to get caught
 You get shot perpendicular to the wall you're being detected on  
 You have a slight amount of air control but not much  
 
+## Laddercannon
+
+Hub skip in Ladder split used in Any% route  
+
+### Technique
+
+[Ideally a step-by-step explanation of setup and execution]
+
 ## Catacannon
 
 Catacomb skip used in Any% route  
 
 ### Technique
+
+[Ideally a step-by-step explanation of setup and execution]
 
 ## Godcannon
 
@@ -34,6 +44,14 @@ Godcannon, replaced god jump in Treetop
 People asked for Jungle tech and they got it  
 Used to get level 4 key in Jungle  
 [Video](https://discord.com/channels/263758771073974273/263758796289998848/893202838388375612)
+
+### Technique
+
+[Ideally a step-by-step explanation of setup and execution]
+
+## Lavacannon
+
+FC skip not currently in use. 6 seconds to send you down the hall
 
 ### Technique
 
