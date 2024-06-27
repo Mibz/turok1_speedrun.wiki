@@ -282,7 +282,7 @@ The goal of Any% is to complete the game as quickly as possible
 ### [**Jumps**](https://youtu.be/YCiwSNdqSVk?si=ExDpNUjIWlIum9LY&t=785)
 
 - Proceed ahead and follow the cliff on your left
-- Skip the checkpoint, then collect the grenade launcher and ammo [TODO: Do you only need one box?]
+- Skip the checkpoint, then collect the grenade launcher and both ammo boxes
 - Navigate the canyon
   - Jump 1: Hug the right wall and jump as late as possible, roughly parallel to the wall. Stay near the wall and turn the corner when it comes. You should land on a log path with a favourable margin of error. Leave yourself enough room to perform Jump 2 rather than trying to get as far as possible.
   - Jump 2: Jump East Southeast off the end of the logs, through the gap between cliff walls, and land on the pillar with Tek Armour. As long as you are strafe-walking you should have no problem making the distance for this jump. You can even make it by running straight forward if you jump late enough.
@@ -300,10 +300,10 @@ The goal of Any% is to complete the game as quickly as possible
   - Ideally you will have collected another extra life by this point but you don't need it for another two splits
 - Pass the pillars and [water hop](tech_Waterhopping) your way East to the tree elevator
 - Enter the elevator, ride it up, and perform the [treetop elevator jump](tech_Treetop-Elevator-Jump)
-- Follow the path into the village area where the Purlins drop. Attack the Northwest Purlin with your knife and perform [Purlin Smash](tech_Purlin-Smash) from that corner
+- Follow the path into the village area where the Purlins drop. Attack the Northwest Purlin with your knife and perform [Purlin Toss](tech_Purlin-Toss) from that corner
 
-  If you don't want to Purlin Smash:
-  - [TODO: Add alt route]
+  If you don't want to Purlin Toss:
+  - Just run down the path yourself, losing ~4 seconds
 - Run behind the wall on the left to skip the pillars, follow the path West past the huts and then North past the checkpoint
   - You can use the 3rd hut on the right to cut a corner to the North path
 - Climb the stairs past the checkpoint at the end of the path, then jump over the wall to skip the pillars
@@ -321,13 +321,13 @@ The goal of Any% is to complete the game as quickly as possible
   - Jeck: There is a clip you can get here that instantly puts you on top of the pillars, skipping the entire dropping animation. It saves like 7 seconds but I have no idea how to replicate it: [Video](https://www.twitch.tv/dr_jeckyl/clip/UninterestedBreakableGarlicBCWarrior-8fESoEsZS-EQvjKZ)
 
   If you don't want to Godcannon:
-  - [TODO: Add alt route]
+  - Run down the path, losing ~10 seconds
 - Head Northwest past the huts and follow the path West to enter the cave
 - Touch the save point to update your checkpoint but do not save
 - Do not collect the Backpack [TODO: Is the run dead if you do?]
 - [One-shot](tech_One-Shot) the Purlin and continue past the pillars
 - Enter the village area and jump onto the teleporter pillar (but not the teleporter) then up to the hut to collect the 2nd Level 7 Key
-  - If you accidentally take the teleporter before grabbing the key, just go back and get it [TODO: How much time does this lose?]
+  - If you accidentally take the teleporter before grabbing the key, just go back and get it, losing ~6 seconds
 - Take the teleporter
 
 ### [**Enter Lost Land**](https://youtu.be/YCiwSNdqSVk?si=ExDpNUjIWlIum9LY&t=1041)
@@ -406,7 +406,8 @@ The goal of Any% is to complete the game as quickly as possible
 
 - Go East and hit the switch along the South wall
 - Run back to the new opening before it closes, then up the ramps
-- Collect the 4th Level 8 Key and the life force to gain an extra life, then die to enemies (you can use the grenade launcher to speed this up) [TODO: How many grenades can you afford to use?]
+- Collect the 4th Level 8 Key and the life force to gain an extra life, then die to enemies
+  - You can use the grenade launcher to speed this up, as long as you have 20+ grenades remaining when you're done
 - Once you respawn, equip the Fusion Cannon, and then save your game. This will be your `The Lost Land 2` save.
 - Load your `The Catacombs` save.
 - Enter the portal to [Mantis](boss_Mantis) and [load warp](tech_Load-Warping) your `The Lost Land 2` save
@@ -436,6 +437,22 @@ The goal of Any% is to complete the game as quickly as possible
 - Enter the teleporter and [load warp](tech_Load-Warping) your `The Lost Land 1` save
 
 ### [**Portal 2**](https://youtu.be/YCiwSNdqSVk?si=ExDpNUjIWlIum9LY&t=1372)
+
+#### Health and Ammo Awareness
+
+**The boss fight at the end of this level has strict health and ammo requirements to be optimal. You want the following stores before starting the fight:**
+
+- 100+ Health
+- 15+ Tek Arrows
+- 100+ Pistol Bullets
+- 20+ Shotgun Shells
+- 20+ Grenades (Try to cap this)
+- 6+ Rockets
+- 500 Minigun (if you picked it up)
+
+and as many Explosive Shells as possible. If any ammo type is below that threshold then there's a high chance it will spawn during the Thunder fight instead of Explosive Shells
+
+---
 
 - Follow the path forward and turn right when you enter the cave
 - Jump down the elevator shaft and perform [Wulf Clip](tech_Wulf-Clip)
