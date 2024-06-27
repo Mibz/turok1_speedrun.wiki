@@ -16,8 +16,7 @@ The goal of Any% is to complete the game as quickly as possible
 [![Video of Current WR](https://img.youtube.com/vi/YCiwSNdqSVk/0.jpg)](https://www.youtube.com/watch?v=YCiwSNdqSVk "Video of Current WR")
 
 - [Version 1.4.6](Downloads#146-aka-update-2) required
-- [Ammo, Health, and Life Force Management](tech_Item-Spawns) are crucial as there are a few areas, particularly boss fights, where you must have a certain amount of each in order for the run to continue being viable. These gates will be called out in the route.
-  - TODO: Consolidate them into a list and add it to the Tech page
+- [Ammo and Life Force management](tech_Item-Spawns) is crucial for the run to remain viable. You must gain 3 extra lives during the course of your run and keep ammo for certain weapons either capped or empty at various points. These are all relatively easy to do, and information is included below, but they can slow or end a run if not done properly
 - Enemy movement is currently unpredictable and throughout the run there are enemies that will be at risk of getting in your way. Some of these enemies will be called out in the guide if they're particularly high risk, but adapting to meandering enemies is a skill that will also have to be practiced.
 
 ---
@@ -462,7 +461,7 @@ The goal of Any% is to complete the game as quickly as possible
 
 ### [**Enter Thunder**](https://youtu.be/YCiwSNdqSVk?si=ExDpNUjIWlIum9LY&t=1504)
 
-**You must have all ammo except Fusion Cannon capped by the end of this split. There are multiple pickups of Explosive Shells towards the end, including two boxes (8 shells) on the main path, so use those to clear enemies if necessary.**
+**You should have all ammo except Fusion Cannon capped by the end of this split. Having Explosive Shells uncapped is not a huge deal but you want as many as possible. There are multiple pickups of Explosive Shells towards the end, including two boxes (8 shells) on the main path, so use those to clear enemies during the split if necessary. Any other uncapped ammo will result in that ammo spawning during Thunder instead of Explosive Shells, slowing down your fight.**
 
 - Jump over the gap and run through the lasers then over the pillars.
   - You can jump directly to the 2nd pillar, and from the 2nd last pillar to the end
@@ -475,7 +474,7 @@ The goal of Any% is to complete the game as quickly as possible
 - Ride the next levitator all the way up and exit East
 - Run straight through the checkpoint and then, in the next room, turn left and follow the path
 - Ride the levitator up to a set of bridges with enemies
-  - These enemies can very easily kill a run by knocking you off of the bridges. Using explosive shells here can reduce that risk at the expense of slowing your Thunder fight [TODO: By how much?]
+  - These enemies can very easily kill a run by knocking you off of the bridges. Using explosive shells here can reduce that risk at the expense of slowing your Thunder fight
 - Follow the path straight ahead and take the elevator at the end
 - Equip the Fusion Cannon and enter the teleporter
 
