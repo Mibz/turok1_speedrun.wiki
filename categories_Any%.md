@@ -98,7 +98,7 @@ The goal of Any% is to complete the game as quickly as possible
 - Grab the Tek Arrows to the left
 - Hop up the small set of stairs then [Walljump](tech_Walljump) in the corner to proceed upwards
 - Run across the area, hopping up the stairs at the other end
-- Move the corner left of the open temple and [CMC](tech_Cmc) up it [TODO: How much time does this save?]
+- Move the corner left of the open temple and [CMC](tech_Cmc) up it. This saves ~4s compared to jumping across
   
   If you don't want to CMC:
   - Climb up the small pyramid at the top of the stairs you just climbed by running to the opposite side of it
@@ -111,11 +111,12 @@ The goal of Any% is to complete the game as quickly as possible
 ### [**Chainjump**](https://youtu.be/YCiwSNdqSVk?si=ExDpNUjIWlIum9LY&t=232)
 
 - Jump out of this room and head straight ahead, up some stairs, and across a large area
-- Use [Pillar Clip](tech_Pillar-Clip) to get to the top of the pillars and fall down behind them [TODO: How much time does this save?]
+- Use [Pillar Clip](tech_Pillar-Clip) to get to the top of the pillars and fall down behind them. This saves ~13 seconds compared to waiting, and ~2 seconds compared to chainjumping
 
   If you don't want to Pillar Clip:
   - Jump onto the last tree on the left side and then up to the switch on the left to lower the pillars
   - As the pillars are lowering, [Chainjump](tech_Chainjump) up to the ledge adjacent to the pillars and then fall down the back of the pillars
+  - If you fail the chainjumps you can just wait for the pillars to descend and jump past them when you can
 - Run straight through the temple but **keep to the left of the checkpoint to avoid triggering it**
 - Take the teleporter
 
@@ -135,7 +136,8 @@ The goal of Any% is to complete the game as quickly as possible
 
 - Run Northeast, avoiding the checkpoint
 - Run up the slope on the left, collect the Auto Shotgun, and follow the edge into a cave
-- Perform [Gate Skip](tech_Gate-Skip) and take the teleporter [TODO: How little LF would you need to have for it to make sense to grab LF in here?]
+- Perform [Gate Skip](tech_Gate-Skip) and take the teleporter
+  - If you find you're struggling with life force in runs then you can take ~3s to grab the purple ones in here and give yourself a lot of leeway throughout the run
 
 ### [**Enter Longhunter**](https://youtu.be/YCiwSNdqSVk?si=ExDpNUjIWlIum9LY&t=307)
 
