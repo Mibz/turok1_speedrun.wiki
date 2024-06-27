@@ -101,11 +101,10 @@ Note that you cannot use [Num .] here
 ### The 62.4 FPS Limit
 
 - Why 62.4 and not just 60 or 62?
-The entire game runs faster at higher framerates. While the game tries to keep it capped to 60, it's not perfect
-People running the game on 60 Hz monitors without v-sync are able to maintain 62.4 FPS, with spikes to 62.6 FPS
-It was noticed that monitors with higher refresh rates were able to get up to 62.9 FPS
-This doesn't sound like much, but it adds up to about a dozen seconds over the course of a run
-Capping the FPS at 62.4 removes the advantage of higher refresh rate monitors while preserving the integrity of the old records [citation needed]
+
+The entire game runs faster at higher framerates. While the game tries to keep it capped to 60, it's not perfect. People running the game on 60 Hz monitors without V-sync are able to maintain 62.4 FPS, with spikes to 62.6 FPS, monitors with higher refresh rates were able to get up to 62.9 FPS. This doesn't sound like much, but it adds up to about a dozen seconds over the course of a run.
+
+Capping the FPS at 62.4 removes the advantage of higher refresh rate monitors while preserving the integrity of the old records.
 
 ## LiveSplit
 
@@ -115,10 +114,7 @@ Capping the FPS at 62.4 removes the advantage of higher refresh rate monitors wh
 
 ### Configure
 
-- TODO: Clean up splits for current routes and upload them
-- TODO: Clean up autosplitter to work with current routes
-- TODO: Try to make autosplitter work with arbitrary splits removed
-- Autosplit is available directly from LiveSplit but can also be found on [GitHub](https://github.com/Glurmo/LiveSplit.ASL.Turok)
+- Autosplit is available directly from LiveSplit but can also be found on [GitHub](https://github.com/Mibz/LiveSplit.ASL.Turok)
 
 ## In-Game Options
 
@@ -166,7 +162,7 @@ Capping the FPS at 62.4 removes the advantage of higher refresh rate monitors wh
 - Light Scatter [On/Off]
   - TODO:
 - Use Occlusion Queries [On/Off]
-  - Dev: "Will request information from the GPU about what meshes it drew the last frame. Turning it off reduces information asked from the drivers, and what the drivers need to pull over the system BUS, at the cost of more vertex data needed to be push per frame"
+  - Dev comment: "Will request information from the GPU about what meshes it drew the last frame. Turning it off reduces information asked from the drivers, and what the drivers need to pull over the system BUS, at the cost of more vertex data needed to be push per frame"
   - The impact of this setting will depend on whether or not you have a bottleneck, as well as where that bottleneck is
   - **If you do not have performance issues then there is no reason to toggle this setting**
   - **If you have performance issues, this setting may or may not impact them**
